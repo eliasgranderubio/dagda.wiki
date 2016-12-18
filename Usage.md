@@ -95,4 +95,19 @@ TO-DO
 
 ### *history* sub-command
 
-TO-DO
+When you use **Dagda** for performing analysis in docker images/containers in a CI environment, maybe you want to compare the reports performed in different times of a concrete docker image. That is way, the docker analysis history is supported by **Dagda**. Below, the `dagda.py history` usage message is shown:
+
+```
+usage: dagda.py history [-h] IMAGE_NAME
+
+Your personal docker security analyzer history.
+
+Positional Arguments:
+  IMAGE_NAME     the analysis history for the requested docker image name will
+                 be shown ordered by descending date
+
+Optional Arguments:
+  -h, --help     show this help message and exit
+```
+
+For example, if you want review the history of a concrete docker analysis, you must type `python3 dagda.py history <DOCKER_IMAGE_NAME_HERE>`.
