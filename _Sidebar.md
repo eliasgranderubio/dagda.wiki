@@ -1,5 +1,6 @@
 * [Home][home]
 * [Usage][usage]
+   * [CLI][cliusage]
 * [Troubleshooting][troubleshooting]
 * [Change Log][changelog]
    * [0.3.0][030]
@@ -8,6 +9,7 @@
 
 [home]: https://github.com/eliasgranderubio/dagda/wiki
 [usage]: https://github.com/eliasgranderubio/dagda/wiki/Usage
+[cliusage]: https://github.com/eliasgranderubio/dagda/wiki/Usage#cli-usage
 [troubleshooting]: https://github.com/eliasgranderubio/dagda/wiki/Troubleshooting 
 [changelog]: https://github.com/eliasgranderubio/dagda/wiki/Change-Log
 [030]: https://github.com/eliasgranderubio/dagda/wiki/Change-Log#030-work-in-progress
