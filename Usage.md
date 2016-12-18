@@ -15,3 +15,17 @@ Optional Arguments:
   -h, --help            show this help message and exit
   -v, --version         show the version message and exit
 ```
+
+In the next subsections, the dagda sub-commands will be described in depth.
+
+### *vuln* sub-command
+
+TO-DO
+
+### *check* sub-command
+
+TO-DO
+
+### *history* sub-command
+
+TO-DO
