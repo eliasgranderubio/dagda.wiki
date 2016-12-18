@@ -18,6 +18,10 @@ Optional Arguments:
 
 In the next subsections, the dagda sub-commands will be described in depth.
 
+   * [*vuln*](#vuln-sub-command)
+   * [*check*](#check-sub-command)
+   * [*history*](#history-sub-command)
+
 ### *vuln* sub-command
 
 **Dagda** needs its own CVEs, BIDs & Exploits database for performing queries over it during the docker images/containers analysis and, in this way, be able to generate the report for each analysis. That is way, the `dagda.py vuln --init` command must be executed the first for populating the database.
