@@ -110,4 +110,7 @@ Optional Arguments:
   -h, --help     show this help message and exit
 ```
 
-For example, if you want review the history of a concrete docker analysis, you must type `python3 dagda.py history <DOCKER_IMAGE_NAME_HERE>`.
+For example, if you want review the history of a concrete docker analysis, you must type:
+```
+    python3 dagda.py history <DOCKER_IMAGE_NAME_HERE>
+```
