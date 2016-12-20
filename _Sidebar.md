@@ -4,9 +4,9 @@
    * [CLI][cliusage]
 * [Troubleshooting][troubleshooting]
 * [Change Log][changelog]
+   * [0.4.0][040]
    * [0.3.0][030]
    * [0.2.0][020]
-   * [0.1.0][010]
 
 [home]: https://github.com/eliasgranderubio/dagda/wiki
 [requirements]: https://github.com/eliasgranderubio/dagda/wiki/Requirements
@@ -14,6 +14,6 @@
 [cliusage]: https://github.com/eliasgranderubio/dagda/wiki/Usage#cli-usage
 [troubleshooting]: https://github.com/eliasgranderubio/dagda/wiki/Troubleshooting 
 [changelog]: https://github.com/eliasgranderubio/dagda/wiki/Change-Log
-[030]: https://github.com/eliasgranderubio/dagda/wiki/Change-Log#030-work-in-progress
+[040]: https://github.com/eliasgranderubio/dagda/wiki/Change-Log#040-work-in-progress
+[030]: https://github.com/eliasgranderubio/dagda/wiki/Change-Log#030-released
 [020]: https://github.com/eliasgranderubio/dagda/wiki/Change-Log#020-released
-[010]: https://github.com/eliasgranderubio/dagda/wiki/Change-Log#010-released
