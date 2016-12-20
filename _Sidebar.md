@@ -1,4 +1,5 @@
 * [Home][home]
+* [Requirements][requirements]
 * [Usage][usage]
    * [CLI][cliusage]
 * [Troubleshooting][troubleshooting]
@@ -8,6 +9,7 @@
    * [0.1.0][010]
 
 [home]: https://github.com/eliasgranderubio/dagda/wiki
+[requirements]: https://github.com/eliasgranderubio/dagda/wiki/Requirements
 [usage]: https://github.com/eliasgranderubio/dagda/wiki/Usage
 [cliusage]: https://github.com/eliasgranderubio/dagda/wiki/Usage#cli-usage
 [troubleshooting]: https://github.com/eliasgranderubio/dagda/wiki/Troubleshooting 
