@@ -91,7 +91,118 @@ When you perform the `dagda.py vuln --init` command for populating the database,
 
 ### *check* sub-command
 
-TO-DO
+The main **Dagda** target is perform the analysis of known vulnerabilities in docker images/containers. That is way, **Dagda** supports both, docker images which can be in the local machine o in a remote docker registries and docker running containers. Below, the `dagda.py check` usage message is shown:
+
+```
+usage: dagda.py check [-h] [-i DOCKER_IMAGE] [-c CONTAINER_ID]
+
+Your personal docker security analyzer.
+
+Optional Arguments:
+  -h, --help            show this help message and exit
+  -i DOCKER_IMAGE, --docker_image DOCKER_IMAGE
+                        the input docker image name
+  -c CONTAINER_ID, --container_id CONTAINER_ID
+                        the input docker container id
+```
+
+For example, if you want perform an analysis over a docker image/container, you must type:
+```
+    python3 dagda.py check -i jboss/wildfly
+```
+
+The previous command can take several minutes for finishing, but the expected output looks like as shown below:
+```
+    {
+        "image_name": "jboss/wildfly",
+        "timestamp": "2016-12-14 13:17:12.802486",
+        "static_analysis": {
+            "os_packages": {
+                "total_os_packages": 182,
+                "vuln_os_packages": 41,
+                "ok_os_packages": 141,
+                "os_packages_details": [
+                    {
+                        "product": "sed",
+                        "version": "4.2.2",
+                        "is_vulnerable": false,
+                        "vulnerabilities": []
+                    },
+                    {
+                        "product": "grep",
+                        "version": "2.20",
+                        "is_vulnerable": true,
+                        "vulnerabilities": [
+                            "CVE-2015-1345"
+                        ]
+                    },
+                    {
+                        "product": "lua",
+                        "version": "5.1.4",
+                        "is_vulnerable": true,
+                        "vulnerabilities": [
+                            "CVE-2014-5461",
+                            "BID-34237"
+                        ]
+                    },
+                    [...]
+                    , {
+                        "is_vulnerable": false,
+                        "product": "sqlite",
+                        "version": "3.7.17",
+                        "vulnerabilities": []
+                    }
+                ]
+            },
+            "prog_lang_dependencies": {
+                "vuln_dependencies": 9,
+                "dependencies_details": {
+                    "java": [
+                        {
+                            "product": "xalan-java",
+                            "version": "2.5.2",
+                            "vulnerabilities": [
+                                "CVE-2014-0107",
+                                "BID-30591",
+                                "BID-32862",
+                                "BID-66397"
+                            ]
+                        },
+                        {
+                            "product": "jboss_wildfly_application_server",
+                            "version": "-",
+                            "vulnerabilities": [
+                                "CVE-2014-0018"
+                            ]
+                        },
+                        [...]
+                        , {
+                            "product": "jboss_weld",
+                            "version": "3.0.0",
+                            "vulnerabilities": [
+                                "CVE-2014-8122",
+                                "BID-74252"
+                            ]
+                        }
+                    ],
+                    "js": [],
+                    "nodejs": [],
+                    "php": [],
+                    "python": [
+                        {
+                            "product": "lxml",
+                            "version": "1.0.1",
+                            "vulnerabilities": [
+                                "CVE-2014-3146"
+                            ]
+                        }
+                    ],
+                    "ruby": []
+                }
+            }
+        }
+    }
+```
 
 ### *history* sub-command
 
