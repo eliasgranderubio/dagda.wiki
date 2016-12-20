@@ -1,4 +1,4 @@
-## 0.3.0 (Work in progress)
+## 0.3.0 (Released)
 
 The following features are already implemented and included in the 0.3.0 release.
 * Added OWASP dependency check + Retire.js for the docker images analysis thanks to Docker dependency checker: [deepfenceio/deepfence_depcheck](https://hub.docker.com/r/deepfenceio/deepfence_depcheck/)
