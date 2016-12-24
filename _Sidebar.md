@@ -11,7 +11,7 @@
 [home]: https://github.com/eliasgranderubio/dagda/wiki
 [requirements]: https://github.com/eliasgranderubio/dagda/wiki/Requirements
 [usage]: https://github.com/eliasgranderubio/dagda/wiki/Usage
-[cliusage]: https://github.com/eliasgranderubio/dagda/wiki/Usage#cli-usage
+[cliusage]: https://github.com/eliasgranderubio/dagda/wiki/CLI-Usage
 [troubleshooting]: https://github.com/eliasgranderubio/dagda/wiki/Troubleshooting 
 [changelog]: https://github.com/eliasgranderubio/dagda/wiki/Change-Log
 [040]: https://github.com/eliasgranderubio/dagda/wiki/Change-Log#040-work-in-progress
