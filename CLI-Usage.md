@@ -161,7 +161,23 @@ For example, if you want review the history of a concrete docker analysis, you m
 
 ### *start* sub-command
 
-TO-DO
+**Dagda** can run in a standalone server mode and allows its use by REST API. Below, the `dagda.py start` usage message is shown:
+```
+usage: dagda.py start [-h] [--server_host SERVER_HOST] [--server_port SERVER_PORT]
+
+The Dagda server.
+
+Optional Arguments:
+  -h, --help            show this help message and exit
+  -s SERVER_HOST, --server_host SERVER_HOST
+                        address/interface where the server binds itself. By
+                        default, Dagda server binds to '127.0.0.1'
+  -p SERVER_PORT, --server_port SERVER_PORT
+                        port where the server binds itself. By default, the
+                        Dagda server port is 5000
+```
+
+If you want know the **Dagda** REST API, see the [REST API](https://github.com/eliasgranderubio/dagda/wiki/REST-API) wiki page.
 
 ### *vuln* sub-command
 
