@@ -2,6 +2,7 @@
 * [Requirements][requirements]
 * [Usage][usage]
    * [CLI][cliusage]
+   * [REST API][restapi]
 * [Troubleshooting][troubleshooting]
 * [Change Log][changelog]
    * [0.4.0][040]
@@ -12,6 +13,7 @@
 [requirements]: https://github.com/eliasgranderubio/dagda/wiki/Requirements
 [usage]: https://github.com/eliasgranderubio/dagda/wiki/Usage
 [cliusage]: https://github.com/eliasgranderubio/dagda/wiki/CLI-Usage
+[restapi]: https://github.com/eliasgranderubio/dagda/wiki/REST-API
 [troubleshooting]: https://github.com/eliasgranderubio/dagda/wiki/Troubleshooting 
 [changelog]: https://github.com/eliasgranderubio/dagda/wiki/Change-Log
 [040]: https://github.com/eliasgranderubio/dagda/wiki/Change-Log#040-work-in-progress
