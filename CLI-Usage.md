@@ -164,6 +164,7 @@ For example, if you want review the history of a concrete docker analysis, you m
 **Dagda** can run in a standalone server mode and allows its use by REST API. Below, the `dagda.py start` usage message is shown:
 ```
 usage: dagda.py start [-h] [--server_host SERVER_HOST] [--server_port SERVER_PORT]
+                  [--mongodb_host MONGODB_HOST] [--mongodb_port MONGODB_PORT]
 
 The Dagda server.
 
@@ -175,6 +176,12 @@ Optional Arguments:
   -p SERVER_PORT, --server_port SERVER_PORT
                         port where the server binds itself. By default, the
                         Dagda server port is 5000
+  -m MONGODB_HOST, --mongodb_host MONGODB_HOST
+                        address/interface where the MongoDB is listening. By
+                        default, MongoDB server is set to '127.0.0.1'
+  -mp MONGODB_PORT, --mongodb_port MONGODB_PORT
+                        port where the MongoDB is listening. By default, the
+                        MongoDB port is set to 27017
 ```
 
 If you want know the **Dagda** REST API, see the [REST API](https://github.com/eliasgranderubio/dagda/wiki/REST-API) wiki page.
