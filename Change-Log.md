@@ -1,6 +1,7 @@
 ## 0.4.0 (Work in progress)
 
 The following features are already implemented and included in the 0.4.0 release.
+* Created a full REST API
 * Improved the vulnerabilities database update process
 
 ## 0.3.0 (Released)
