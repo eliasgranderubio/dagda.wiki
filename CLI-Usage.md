@@ -15,6 +15,12 @@ Optional Arguments:
   -v, --version         show the version message and exit
 ```
 
+First, you must start the **Dagda** server, and then, before the **Dagda** CLI usage, you must set the next environment variables as you need:
+```
+    export DAGDA_HOST='127.0.0.1'
+    export DAGDA_PORT=5000
+```
+
 In the next subsections, the dagda sub-commands will be described in depth.
    
    * [*check*](#check-sub-command)
@@ -44,10 +50,44 @@ For example, if you want perform an analysis over a docker image/container, you 
     python3 dagda.py check -i jboss/wildfly
 ```
 
-The previous command can take several minutes for finishing, but the expected output looks like as shown below:
+The expected output looks like as shown below:
 ```
     {
+        "_id": "58667994ed253915723c50e7",
+        "msg": "Accepted the analysis of <jboss/wildfly>"
+    }
+```
+The analysis can take several minutes for finishing, so be patient. If you want review the analysis report, see the [*history*](#history-sub-command) command.
+
+### *history* sub-command
+
+When you use **Dagda** for performing analysis in docker images/containers in a CI environment, maybe you want to compare the reports performed in different times of a concrete docker image. That is way, the docker analysis history is supported by **Dagda**. Below, the `dagda.py history` usage message is shown:
+
+```
+usage: dagda.py history [-h] IMAGE_NAME [--id REPORT_ID]
+
+Your personal docker security analyzer history.
+
+Positional Arguments:
+  IMAGE_NAME     the full analysis history for the requested docker image name
+                 will be shown ordered by descending date
+
+Optional Arguments:
+  -h, --help            show this help message and exit
+  --id REPORT_ID        the report with this id will be shown
+```
+
+For example, if you want review the full history of a concrete docker analysis, you must type:
+```
+    python3 dagda.py history <DOCKER_IMAGE_NAME_HERE>
+```
+
+On the other hand, if you have the `58667994ed253915723c50e7` analysis id for the `jboss/wildfly` docker image name, when you type `python3 dagda.py history jboss/wildfly --id 58667994ed253915723c50e7`, the expected output looks like as shown below.
+```
+    {
+        "id": "58667994ed253915723c50e7",
         "image_name": "jboss/wildfly",
+        "status": "Completed",
         "timestamp": "2016-12-14 13:17:12.802486",
         "static_analysis": {
             "os_packages": {
@@ -137,28 +177,6 @@ The previous command can take several minutes for finishing, but the expected ou
     }
 ```
 
-### *history* sub-command
-
-When you use **Dagda** for performing analysis in docker images/containers in a CI environment, maybe you want to compare the reports performed in different times of a concrete docker image. That is way, the docker analysis history is supported by **Dagda**. Below, the `dagda.py history` usage message is shown:
-
-```
-usage: dagda.py history [-h] IMAGE_NAME
-
-Your personal docker security analyzer history.
-
-Positional Arguments:
-  IMAGE_NAME     the analysis history for the requested docker image name will
-                 be shown ordered by descending date
-
-Optional Arguments:
-  -h, --help     show this help message and exit
-```
-
-For example, if you want review the history of a concrete docker analysis, you must type:
-```
-    python3 dagda.py history <DOCKER_IMAGE_NAME_HERE>
-```
-
 ### *start* sub-command
 
 **Dagda** can run in a standalone server mode and allows its use by REST API. Below, the `dagda.py start` usage message is shown:
@@ -192,7 +210,7 @@ If you want know the **Dagda** REST API, see the [REST API](https://github.com/e
 
 On the other hand, you can perform queries over the database in the same way that **Dagda**. Below, the `dagda.py vuln` usage message is shown:
 ```
-usage: dagda.py vuln [-h] [--init]
+usage: dagda.py vuln [-h] [--init] [--init_status]
                   [--bid BID] [--cve CVE] [--exploit_db EXPLOIT_DB]
                   [--product PRODUCT] [--product_version PRODUCT_VERSION]
 
@@ -209,6 +227,7 @@ Optional Arguments:
                         Exploit Database. If this argument is present, all
                         CVEs, BIDs and exploits of your local database will be
                         updated.
+  --init_status         retrieves the initialization status
   --bid BID             all product with this BugTraq Id (BID) vulnerability
                         will be shown
   --cve CVE             all products with this CVE vulnerability will be shown
@@ -221,7 +240,6 @@ Optional Arguments:
                         extra filter for product query about its CVE/BID
                         vulnerabilities and exploits. If this argument is
                         present, the "--product" argument must be present too
-
 ```
  
 As you can see in the previous usage message, you can perform queries by CVE, BID or Exploit_DB, or by product and product version (Keep in mind that `--product_version` is a optional argument when you query by `--product`). A usage example would be the next one: 
