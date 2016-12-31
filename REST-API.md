@@ -151,10 +151,104 @@ TO-DO
   </tr>
 </table>
 #### vuln/bid/&lt;int:bid_id>
-TO-DO
+<table style="width:100%"> 
+  <tr>
+    <td align="right">DESCRIPTION</td>
+    <td>Gets the vulnerable products by BID.</td>
+  </tr>
+  <tr>
+    <td align="right">METHOD</td>
+    <td>GET</td>
+  </tr>
+  <tr>
+    <td align="right">URL</td>
+    <td>vuln/bid/&lt;int:bid_id></td>
+  </tr>
+  <tr>
+    <td align="right">PARAMETERS</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td align="right">RETURNS</td>
+    <td>HTTP/1.1 200 OK<pre>
+[
+    { 
+    	"product" : "&lt;PRODUCT_NAME>", 
+        "version" : "&lt;PRODUCT_VERSION>"
+    },
+    { 
+    	"product" : "&lt;PRODUCT_NAME>", 
+        "version" : "&lt;PRODUCT_VERSION>"
+    }
+]</pre>
+    </td>
+  </tr>
+</table>
 #### vuln/cve/&lt;string:cve_id>
 TO-DO
 #### vuln/exploit/&lt;int:exploit_id>
-TO-DO
+<table style="width:100%"> 
+  <tr>
+    <td align="right">DESCRIPTION</td>
+    <td>Gets the vulnerable products by ExploitDB Id.</td>
+  </tr>
+  <tr>
+    <td align="right">METHOD</td>
+    <td>GET</td>
+  </tr>
+  <tr>
+    <td align="right">URL</td>
+    <td>vuln/exploit/&lt;int:exploit_id></td>
+  </tr>
+  <tr>
+    <td align="right">PARAMETERS</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td align="right">RETURNS</td>
+    <td>HTTP/1.1 200 OK<pre>
+[
+    { 
+    	"product" : "&lt;PRODUCT_NAME>", 
+        "version" : "&lt;PRODUCT_VERSION>"
+    },
+    { 
+    	"product" : "&lt;PRODUCT_NAME>", 
+        "version" : "&lt;PRODUCT_VERSION>"
+    }
+]</pre>
+    </td>
+  </tr>
+</table>
 #### vuln/products/&lt;string:product>(/&lt;string:version>)
-TO-DO
+<table style="width:100%"> 
+  <tr>
+    <td align="right">DESCRIPTION</td>
+    <td>Gets the CVEs, BIDs and Exploit_DB Ids by product and version.</td>
+  </tr>
+  <tr>
+    <td align="right">METHOD</td>
+    <td>GET</td>
+  </tr>
+  <tr>
+    <td align="right">URL</td>
+    <td>vuln/products/&lt;string:product>(/&lt;string:version>)</td>
+  </tr>
+  <tr>
+    <td align="right">PARAMETERS</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td align="right">RETURNS</td>
+    <td>HTTP/1.1 200 OK<pre>
+[
+    "CVE-&lt;CVE_ID_1>",
+    "CVE-&lt;CVE_ID_2>", 
+    "CVE-&lt;CVE_ID_3>", 
+    "BID-&lt;BID_ID_1>", 
+    "BID-&lt;BID_ID_2>", 
+    "EXPLOIT_DB_ID-&lt;EXPLOIT_DB_ID_1>"
+]</pre>
+    </td>
+  </tr>
+</table>
