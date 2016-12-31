@@ -3,19 +3,19 @@ When you start the **Dagda** server, it gives you full access to **Dagda** via R
 See the [*start* sub-command](https://github.com/eliasgranderubio/dagda/wiki/CLI-Usage#start-sub-command) for knowning how to start **Dagda** server.
 
 At the moment, the REST API has the next services shwon below:
-* [*check* service](#check-service)
-   * check/images/&lt;path:image_name>
-   * check/containers/&lt;string:container_id>
-* [*history* service](#history-service)
-   * history/&lt;path:image_name>
-* [*vuln* service](#vuln-service)
-   * vuln/init
-   * vuln/init-status
-   * vuln/bid/&lt;int:bid_id>
-   * vuln/cve/&lt;string:cve_id>
-   * vuln/exploit/&lt;int:exploit_id>
-   * vuln/products/&lt;string:product>
-   * vuln/products/&lt;string:product>/&lt;string:version> 
+* **[*check* service](#check-service)**
+   * [check/images/&lt;path:image_name>](#checkimagespathimage_name)
+   * [check/containers/&lt;string:container_id>](#checkcontainersstringcontainer_id)
+* **[*history* service](#history-service)**
+   * [history/&lt;path:image_name>](#historypathimage_name)
+* **[*vuln* service](#vuln-service)**
+   * [vuln/init](#vulninit)
+   * [vuln/init-status](#vulninit-status)
+   * [vuln/bid/&lt;int:bid_id>](#vulnbidintbid_id)
+   * [vuln/cve/&lt;string:cve_id>](#vulncvestringcve_id)
+   * [vuln/exploit/&lt;int:exploit_id>](#vulnexploitintexploit_id)
+   * [vuln/products/&lt;string:product>](#vulnproductsstringproduct)
+   * [vuln/products/&lt;string:product>/&lt;string:version>](#vulnproductsstringproductstringversion)
 
 ## Version Prefix
 All API routes are prefixed with `/v1/`.
