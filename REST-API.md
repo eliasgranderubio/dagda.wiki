@@ -97,7 +97,32 @@ TO-DO
 
 ### *vuln* service
 #### vuln/init
-TO-DO
+<table style="width:100%"> 
+  <tr>
+    <td align="right">DESCRIPTION</td>
+    <td>Initializes or updates the vulnerabilities database.</td>
+  </tr>
+  <tr>
+    <td align="right">METHOD</td>
+    <td>POST</td>
+  </tr>
+  <tr>
+    <td align="right">URL</td>
+    <td>vuln/init</td>
+  </tr>
+  <tr>
+    <td align="right">PARAMETERS</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td align="right">RETURNS</td>
+    <td>HTTP/1.1 202 Accepted<pre>
+{
+    "msg": "Accepted the init db request"
+}</pre>
+    </td>
+  </tr>
+</table>
 #### vuln/init-status
 <table style="width:100%"> 
   <tr>
