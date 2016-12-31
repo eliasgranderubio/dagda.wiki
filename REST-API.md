@@ -52,7 +52,7 @@ The following HTTP status codes are used throughout the API.
     <td>None</td>
   </tr>
   <tr>
-    <td align="right">RETURNS</td>
+    <td align="right" valign="top">RETURNS</td>
     <td>HTTP/1.1 202 Accepted<pre>
 {
     "_id": "58667994ed253915723c50e7",
@@ -80,7 +80,7 @@ The following HTTP status codes are used throughout the API.
     <td>None</td>
   </tr>
   <tr>
-    <td align="right">RETURNS</td>
+    <td align="right" valign="top">RETURNS</td>
     <td>HTTP/1.1 202 Accepted<pre>
 {
     "_id": "58667994ed253915723c50e7",
@@ -110,7 +110,7 @@ The following HTTP status codes are used throughout the API.
     <td><b>id:</b> optional filter for getting only the report with this id</td>
   </tr>
   <tr>
-    <td align="right">RETURNS</td>
+    <td align="right" valign="top">RETURNS</td>
     <td>HTTP/1.1 200 OK<pre>
 [
    {
@@ -229,7 +229,7 @@ The following HTTP status codes are used throughout the API.
     <td>None</td>
   </tr>
   <tr>
-    <td align="right">RETURNS</td>
+    <td align="right" valign="top">RETURNS</td>
     <td>HTTP/1.1 202 Accepted<pre>
 {
     "msg": "Accepted the init db request"
@@ -256,7 +256,7 @@ The following HTTP status codes are used throughout the API.
     <td>None</td>
   </tr>
   <tr>
-    <td align="right">RETURNS</td>
+    <td align="right" valign="top">RETURNS</td>
     <td>HTTP/1.1 200 OK<pre>
 {
     "status": "Updated", 
@@ -284,7 +284,7 @@ The following HTTP status codes are used throughout the API.
     <td>None</td>
   </tr>
   <tr>
-    <td align="right">RETURNS</td>
+    <td align="right" valign="top">RETURNS</td>
     <td>HTTP/1.1 200 OK<pre>
 [
     { 
@@ -318,7 +318,7 @@ The following HTTP status codes are used throughout the API.
     <td>None</td>
   </tr>
   <tr>
-    <td align="right">RETURNS</td>
+    <td align="right" valign="top">RETURNS</td>
     <td>HTTP/1.1 200 OK<pre>
 [
     { 
@@ -356,7 +356,7 @@ The following HTTP status codes are used throughout the API.
     <td>None</td>
   </tr>
   <tr>
-    <td align="right">RETURNS</td>
+    <td align="right" valign="top">RETURNS</td>
     <td>HTTP/1.1 200 OK<pre>
 [
     { 
@@ -390,7 +390,7 @@ The following HTTP status codes are used throughout the API.
     <td>None</td>
   </tr>
   <tr>
-    <td align="right">RETURNS</td>
+    <td align="right" valign="top">RETURNS</td>
     <td>HTTP/1.1 200 OK<pre>
 [
     "CVE-&lt;CVE_ID_1>",
