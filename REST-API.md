@@ -14,8 +14,7 @@ At the moment, the REST API has the next services shwon below:
    * [vuln/bid/&lt;int:bid_id>](#vulnbidintbid_id)
    * [vuln/cve/&lt;string:cve_id>](#vulncvestringcve_id)
    * [vuln/exploit/&lt;int:exploit_id>](#vulnexploitintexploit_id)
-   * [vuln/products/&lt;string:product>](#vulnproductsstringproduct)
-   * [vuln/products/&lt;string:product>/&lt;string:version>](#vulnproductsstringproductstringversion)
+   * [vuln/products/&lt;string:product>(/&lt;string:version>)](#vulnproductsstringproductstringversion)
 
 ## Version Prefix
 All API routes are prefixed with `/v1/`.
@@ -157,6 +156,5 @@ TO-DO
 TO-DO
 #### vuln/exploit/&lt;int:exploit_id>
 TO-DO
-#### vuln/products/&lt;string:product>
-#### vuln/products/&lt;string:product>/&lt;string:version>
+#### vuln/products/&lt;string:product>(/&lt;string:version>)
 TO-DO
