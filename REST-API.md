@@ -47,7 +47,33 @@ TO-DO
 #### vuln/init
 TO-DO
 #### vuln/init-status
-TO-DO
+<table style="width:100%"> 
+  <tr>
+    <td align="right">DESCRIPTION</td>
+    <td>Returns the initialization status of the vulnerabilities database.</td>
+  </tr>
+  <tr>
+    <td align="right">METHOD</td>
+    <td>GET</td>
+  </tr>
+  <tr>
+    <td align="right">URL</td>
+    <td>vuln/init-status</td>
+  </tr>
+  <tr>
+    <td align="right">PARAMETERS</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td align="right">RETURNS</td>
+    <td>HTTP/1.1 200 OK<pre>
+{
+    "status": "Updated", 
+    "timestamp": "2016-12-31 12:32:14.381080"
+}</pre>
+    </td>
+  </tr>
+</table>
 #### vuln/bid/&lt;int:bid_id>
 TO-DO
 #### vuln/cve/&lt;string:cve_id>
