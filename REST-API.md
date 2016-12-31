@@ -92,7 +92,122 @@ The following HTTP status codes are used throughout the API.
 
 ### *history* service
 #### history/&lt;path:image_name>
-TO-DO
+<table style="width:100%"> 
+  <tr>
+    <td align="right">DESCRIPTION</td>
+    <td>Gets the full analysis history for the requested docker image name.</td>
+  </tr>
+  <tr>
+    <td align="right">METHOD</td>
+    <td>GET</td>
+  </tr>
+  <tr>
+    <td align="right">URL</td>
+    <td>history/&lt;path:image_name></td>
+  </tr>
+  <tr>
+    <td align="right">PARAMETERS</td>
+    <td><b>id:</b> optional filter for getting only the report with this id</td>
+  </tr>
+  <tr>
+    <td align="right">RETURNS</td>
+    <td>HTTP/1.1 200 OK<pre>
+[
+   {
+      "id": "58667994ed253915723c50e7",
+      "image_name": "jboss/wildfly",
+      "status": "Completed",
+      "timestamp": "2016-12-14 13:17:12.802486",
+      "static_analysis": {
+          "os_packages": {
+             "total_os_packages": 182,
+             "vuln_os_packages": 41,
+             "ok_os_packages": 141,
+             "os_packages_details": [
+                {
+                   "product": "sed",
+                   "version": "4.2.2",
+                   "is_vulnerable": false,
+                   "vulnerabilities": []
+                },
+                {
+                   "product": "grep",
+                   "version": "2.20",
+                   "is_vulnerable": true,
+                   "vulnerabilities": [
+                      "CVE-2015-1345"
+                   ]
+                },
+                {
+                   "product": "lua",
+                   "version": "5.1.4",
+                   "is_vulnerable": true,
+                   "vulnerabilities": [
+                      "CVE-2014-5461",
+                      "BID-34237"
+                   ]
+                },
+                [...]
+                , {
+                   "product": "sqlite",
+                   "version": "3.7.17",
+                   "is_vulnerable": false,
+                   "vulnerabilities": []
+                }
+             ]
+          },
+          "prog_lang_dependencies": {
+             "vuln_dependencies": 9,
+             "dependencies_details": {
+                "java": [
+                   {
+                      "product": "xalan-java",
+                      "version": "2.5.2",
+                      "vulnerabilities": [
+                         "CVE-2014-0107",
+                         "BID-30591",
+                         "BID-32862",
+                         "BID-66397"
+                      ]
+                   },
+                   {
+                      "product": "jboss_wildfly_application_server",
+                      "version": "-",
+                      "vulnerabilities": [
+                         "CVE-2014-0018"
+                      ]
+                   },
+                   [...]
+                   , {
+                      "product": "jboss_weld",
+                      "version": "3.0.0",
+                      "vulnerabilities": [
+                         "CVE-2014-8122",
+                         "BID-74252"
+                      ]
+                   }
+                ],
+                "js": [],
+                "nodejs": [],
+                "php": [],
+                "python": [
+                   {
+                      "product": "lxml",
+                      "version": "1.0.1",
+                      "vulnerabilities": [
+                         "CVE-2014-3146"
+                      ]
+                   }
+                ],
+                "ruby": []
+             }
+          }
+       }
+   }
+]</pre>
+    </td>
+  </tr>
+</table>
 
 ### *vuln* service
 #### vuln/init
