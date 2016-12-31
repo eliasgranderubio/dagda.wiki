@@ -2,7 +2,7 @@ When you start the **Dagda** server, it gives you full access to **Dagda** via R
 
 See the [*start* sub-command](https://github.com/eliasgranderubio/dagda/wiki/CLI-Usage#start-sub-command) for knowning how to start **Dagda** server.
 
-At the moment, the REST API has the next services shwon below:
+At the moment, the REST API has the next services shown below:
 * **[*check* service](#check-service)**
    * [check/images/&lt;path:image_name>](#checkimagespathimage_name)
    * [check/containers/&lt;string:container_id>](#checkcontainersstringcontainer_id)
