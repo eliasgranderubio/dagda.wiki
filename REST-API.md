@@ -185,7 +185,43 @@ TO-DO
   </tr>
 </table>
 #### vuln/cve/&lt;string:cve_id>
-TO-DO
+<table style="width:100%"> 
+  <tr>
+    <td align="right">DESCRIPTION</td>
+    <td>Gets the vulnerable products by CVE.</td>
+  </tr>
+  <tr>
+    <td align="right">METHOD</td>
+    <td>GET</td>
+  </tr>
+  <tr>
+    <td align="right">URL</td>
+    <td>vuln/cve/&lt;string:cve_id></td>
+  </tr>
+  <tr>
+    <td align="right">PARAMETERS</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td align="right">RETURNS</td>
+    <td>HTTP/1.1 200 OK<pre>
+[
+    { 
+    	"vendor" : "&lt;PRODUCT_VENDOR>",
+    	"product": "&lt;PRODUCT_NAME>", 
+        "version": "&lt;PRODUCT_VERSION>",
+        "year" : "&lt;CVE_YEAR>"
+    },
+    { 
+    	"vendor" : "&lt;PRODUCT_VENDOR>",
+    	"product": "&lt;PRODUCT_NAME>", 
+        "version": "&lt;PRODUCT_VERSION>",
+        "year" : "&lt;CVE_YEAR>"
+    }
+]</pre>
+    </td>
+  </tr>
+</table>
 #### vuln/exploit/&lt;int:exploit_id>
 <table style="width:100%"> 
   <tr>
