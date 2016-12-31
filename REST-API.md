@@ -3,12 +3,12 @@ When you start the **Dagda** server, it gives you full access to **Dagda** via R
 See the [*start* sub-command](https://github.com/eliasgranderubio/dagda/wiki/CLI-Usage#start-sub-command) for knowning how to start **Dagda** server.
 
 At the moment, the REST API has the next services shwon below:
-* *check* service
+* [*check* service](#check-service)
    * check/images/<path:image_name>
    * check/containers/<string:container_id>
-* *history* service
+* [*history* service](#history-service)
    * history/<path:image_name>
-* *vuln* service
+* [*vuln* service](#vuln-service)
    * vuln/init
    * vuln/init-status
    * vuln/bid/<int:bid_id>
