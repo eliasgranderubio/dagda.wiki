@@ -4,19 +4,18 @@ See the [*start* sub-command](https://github.com/eliasgranderubio/dagda/wiki/CLI
 
 At the moment, the REST API has the next services shwon below:
 * [*check* service](#check-service)
-   * check/images/<path:image_name>
-   * check/containers/<string:container_id>
+   * check/images/&lt;path:image_name>
+   * check/containers/&lt;string:container_id>
 * [*history* service](#history-service)
-   * history/<path:image_name>
+   * history/&lt;path:image_name>
 * [*vuln* service](#vuln-service)
    * vuln/init
    * vuln/init-status
-   * vuln/bid/<int:bid_id>
-   * vuln/cve/<string:cve_id>
-   * vuln/exploit/<int:exploit_id>
-   * vuln/products/<string:product>
-   * vuln/products/<string:product>/<string:version> 
-
+   * vuln/bid/&lt;int:bid_id>
+   * vuln/cve/&lt;string:cve_id>
+   * vuln/exploit/&lt;int:exploit_id>
+   * vuln/products/&lt;string:product>
+   * vuln/products/&lt;string:product>/&lt;string:version> 
 
 ## Version Prefix
 All API routes are prefixed with `/v1/`.
@@ -35,13 +34,26 @@ The following HTTP status codes are used throughout the API.
 ## REST API Services
 
 ### *check* service
-
+#### check/images/&lt;path:image_name>
+TO-DO
+#### check/containers/&lt;string:container_id>
 TO-DO
 
 ### *history* service
-
+#### history/&lt;path:image_name>
 TO-DO
 
 ### *vuln* service
-
+#### vuln/init
+TO-DO
+#### vuln/init-status
+TO-DO
+#### vuln/bid/&lt;int:bid_id>
+TO-DO
+#### vuln/cve/&lt;string:cve_id>
+TO-DO
+#### vuln/exploit/&lt;int:exploit_id>
+TO-DO
+#### vuln/products/&lt;string:product>
+#### vuln/products/&lt;string:product>/&lt;string:version>
 TO-DO
