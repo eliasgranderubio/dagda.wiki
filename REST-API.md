@@ -35,9 +35,61 @@ The following HTTP status codes are used throughout the API.
 
 ### *check* service
 #### check/images/&lt;path:image_name>
-TO-DO
+<table style="width:100%"> 
+  <tr>
+    <td align="right">DESCRIPTION</td>
+    <td>Performs an analysis over a docker image.</td>
+  </tr>
+  <tr>
+    <td align="right">METHOD</td>
+    <td>POST</td>
+  </tr>
+  <tr>
+    <td align="right">URL</td>
+    <td>check/images/&lt;path:image_name></td>
+  </tr>
+  <tr>
+    <td align="right">PARAMETERS</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td align="right">RETURNS</td>
+    <td>HTTP/1.1 202 Accepted<pre>
+{
+    "_id": "58667994ed253915723c50e7",
+    "msg": "Accepted the analysis of &lt;IMAGE_NAME>"
+}</pre>
+    </td>
+  </tr>
+</table>
 #### check/containers/&lt;string:container_id>
-TO-DO
+<table style="width:100%"> 
+  <tr>
+    <td align="right">DESCRIPTION</td>
+    <td>Performs an analysis over a running docker container.</td>
+  </tr>
+  <tr>
+    <td align="right">METHOD</td>
+    <td>POST</td>
+  </tr>
+  <tr>
+    <td align="right">URL</td>
+    <td>check/containers/&lt;string:container_id></td>
+  </tr>
+  <tr>
+    <td align="right">PARAMETERS</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td align="right">RETURNS</td>
+    <td>HTTP/1.1 202 Accepted<pre>
+{
+    "_id": "58667994ed253915723c50e7",
+    "msg": "Accepted the analysis of &lt;IMAGE_NAME> with id: &lt;CONTAINER_ID>"
+}</pre>
+    </td>
+  </tr>
+</table>
 
 ### *history* service
 #### history/&lt;path:image_name>
