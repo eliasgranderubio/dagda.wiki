@@ -1,7 +1,11 @@
-## 0.4.0 (Work in progress)
+## 0.5.0 (Work in progress)
+
+Dagda 0.5.0 is currently in the planning phase.
+
+## 0.4.0 (Released)
 
 The following features are already implemented and included in the 0.4.0 release.
-* Created a full REST API
+* Created a full REST API for **Dagda** server
 * Improved the vulnerabilities database update process
 
 ## 0.3.0 (Released)
