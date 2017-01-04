@@ -53,7 +53,7 @@ For example, if you want perform an analysis over a docker image/container, you 
 The expected output looks like as shown below:
 ```
     {
-        "_id": "58667994ed253915723c50e7",
+        "id": "58667994ed253915723c50e7",
         "msg": "Accepted the analysis of <jboss/wildfly>"
     }
 ```
