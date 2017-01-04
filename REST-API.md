@@ -55,7 +55,7 @@ The following HTTP status codes are used throughout the API.
     <td align="right" valign="top">RETURNS</td>
     <td>HTTP/1.1 202 Accepted<pre>
 {
-    "_id": "58667994ed253915723c50e7",
+    "id": "58667994ed253915723c50e7",
     "msg": "Accepted the analysis of &lt;IMAGE_NAME>"
 }</pre>
     </td>
@@ -83,7 +83,7 @@ The following HTTP status codes are used throughout the API.
     <td align="right" valign="top">RETURNS</td>
     <td>HTTP/1.1 202 Accepted<pre>
 {
-    "_id": "58667994ed253915723c50e7",
+    "id": "58667994ed253915723c50e7",
     "msg": "Accepted the analysis of &lt;IMAGE_NAME> with id: &lt;CONTAINER_ID>"
 }</pre>
     </td>
