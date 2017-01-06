@@ -217,7 +217,8 @@ The following HTTP status codes are used throughout the API.
 <table style="width:100%"> 
   <tr>
     <td align="right">DESCRIPTION</td>
-    <td>Starts to monitoring a running docker container for detecting anomalous activities.</td>
+    <td>Starts to monitoring a running docker container<br/>
+for detecting anomalous activities.</td>
   </tr>
   <tr>
     <td align="right">METHOD</td>
