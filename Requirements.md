@@ -33,3 +33,16 @@ You can also run MongoDB using docker:
     docker pull mongo
     docker run -d -p 27017:27017 mongo
 ```
+
+### Installation of kernel headers in the host OS
+
+You must have installed the kernel headers in the host OS because **Dagda** is integrated with [Sysdig Falco](http://www.sysdig.org/falco/) for monitoring runtime docker containers to detect anomalous activities.
+
+This can usually be done on Debian-like distributions with: `apt-get -y install linux-headers-$(uname -r)`
+
+Or, on RHEL-like distributions: `yum -y install kernel-devel-$(uname -r)`
+
+After that, run the command `/usr/lib/dkms/dkms_autoinstaller start` is recommended for avoiding the next Sysdig Falco error trace:
+```
+rmmod: ERROR: Module sysdig_probe is not currently loaded
+```
