@@ -1,6 +1,9 @@
 Typically, Dagda works fine, but some scenarios can cause problems. So here are some quick solutions to help get back on track.
 
-## 1. Avoid Syslog as your Docker Logging Driver 
+* [Avoid Syslog as your Docker Logging Driver](#avoid-syslog-as-your-docker-logging-driver)
+* [Install the kernel headers in the host OS](#install-the-kernel-headers-in-the-host-os)
+
+## Avoid Syslog as your Docker Logging Driver 
 
 When Syslog is your Docker Logging Driver, the error you get might be like this:
 ```
@@ -41,3 +44,29 @@ The [Docker-py](https://github.com/docker/docker-py) `.logs()` function raises t
 
 For fixing this issue, you must set your `dockerd` log driver like `--log-driver=json-file` or like `--log-driver=journald`.
 
+## Install the kernel headers in the host OS 
+
+**Dagda** is integrated with [Sysdig Falco](http://www.sysdig.org/falco/) for monitoring runtime docker containers to detect anomalous activities, so if you have not installed the kernel headers in the host OS, the error you get might be like this:
+```
+Traceback (most recent call last):
+  File "dagda.py", line 98, in <module>
+    main(DagdaCLIParser())
+  File "dagda.py", line 40, in main
+    ds.run()
+  File "/home/egrande/workspace/github/dagda/dagda/api/dagda_server.py", line 59, in run
+    self.sysdig_falco_monitor.pre_check()
+  File "/home/egrande/workspace/github/dagda/dagda/analysis/runtime/sysdig_falco_monitor.py", line 43, in pre_check
+    raise OSError('Error: The kernel headers are not installed in the host operating system.')
+OSError: Error: The kernel headers are not installed in the host operating system.
+```
+
+For fixing this issue, the kernel headers must be installed in the host operating system, before running **Dagda**.
+
+This can usually be done on Debian-like distributions with: `apt-get -y install linux-headers-$(uname -r)`
+
+Or, on RHEL-like distributions: `yum -y install kernel-devel-$(uname -r)`
+
+After that, run the command `/usr/lib/dkms/dkms_autoinstaller start` is recommended for avoiding the next Sysdig Falco error trace:
+```
+rmmod: ERROR: Module sysdig_probe is not currently loaded
+```
