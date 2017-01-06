@@ -214,9 +214,86 @@ The following HTTP status codes are used throughout the API.
 
 ### *monitor* service
 #### monitor/containers/&lt;string:container_id>/start
-TO-DO
+<table style="width:100%"> 
+  <tr>
+    <td align="right">DESCRIPTION</td>
+    <td>Starts to monitoring a running docker container for detecting anomalous activities.</td>
+  </tr>
+  <tr>
+    <td align="right">METHOD</td>
+    <td>POST</td>
+  </tr>
+  <tr>
+    <td align="right">URL</td>
+    <td>monitor/containers/&lt;string:container_id>/start</td>
+  </tr>
+  <tr>
+    <td align="right">PARAMETERS</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td align="right" valign="top">RETURNS</td>
+    <td>HTTP/1.1 202 Accepted<pre>
+{
+	"id": "586f7631ed25396a829baaf4", 
+    "image_name": "jboss/wildfly", 
+    "msg": "Monitoring of docker container with id &lt;69dbf26ab368> started"
+}</pre>
+    </td>
+  </tr>
+</table>
 
 #### monitor/containers/&lt;string:container_id>/stop
+<table style="width:100%"> 
+  <tr>
+    <td align="right">DESCRIPTION</td>
+    <td>Stops the monitoring over a running docker container.</td>
+  </tr>
+  <tr>
+    <td align="right">METHOD</td>
+    <td>POST</td>
+  </tr>
+  <tr>
+    <td align="right">URL</td>
+    <td>monitor/containers/&lt;string:container_id>/stop</td>
+  </tr>
+  <tr>
+    <td align="right">PARAMETERS</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td align="right" valign="top">RETURNS</td>
+    <td>HTTP/1.1 200 OK<pre>
+{
+   "id": "586f7631ed25396a829baaf4",
+   "image_name": "jboss/wildfly",
+   "timestamp": "2017-01-06 10:49:21.212508",
+   "status": "Completed",
+   "runtime_analysis": {
+      "container_id": "69dbf26ab368",
+      "start_timestamp": "2017-01-06 10:49:21.212508",
+      "stop_timestamp": "2017-01-06 10:50:16.343847",
+      "anomalous_activities_detected": {
+         "anomalous_counts_by_severity": {
+            "Warning": 2
+         },
+         "anomalous_activities_details": [{
+            "output": "10:49:47.492517329: Warning Unexpected setuid call by non-sudo, non-root program (user=&lt;NA> command=ping 8.8.8.8 uid=&lt;NA>) container=thirsty_spence (id=69dbf26ab368)",
+            "priority": "Warning",
+            "rule": "Non sudo setuid",
+            "time": "2017-01-06 10:49:47.492516"
+         }, {
+            "output": "10:49:53.181654702: Warning Unexpected setuid call by non-sudo, non-root program (user=&lt;NA> command=ping 8.8.4.4 uid=&lt;NA>) container=thirsty_spence (id=69dbf26ab368)",
+            "priority": "Warning",
+            "rule": "Non sudo setuid",
+            "time": "2017-01-06 10:49:53.181653"
+         }]
+      }
+   }
+}</pre>
+    </td>
+  </tr>
+</table>
 
 ### *vuln* service
 #### vuln/init
