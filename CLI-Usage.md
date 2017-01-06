@@ -1,4 +1,4 @@
-**Dagda** has a single CLI that allows to perform several sub-commands. Each sub-command has a single target, such as perform the analysis of known vulnerabilities in docker images/containers, retrieve the analysis history for a concrete docker image/container or perform queries over the CVEs, BIDs & Exploits database which **Dagda** needs for working. Below, the `dagda.py` usage message is shown:
+**Dagda** has a single CLI that allows to perform several sub-commands. Each sub-command has a single target, such as perform the static analysis of known vulnerabilities in docker images/containers, perform monitoring over running containers for detecting anomalous activities, retrieve the analysis history of a concrete docker image/container or perform queries over the CVEs, BIDs & Exploits database which **Dagda** needs for working. Below, the `dagda.py` usage message is shown:
 ```
 usage: dagda.py [--version] [--help] <command> [args]
 
@@ -6,6 +6,8 @@ Dagda Commands:
   check                 perform the analysis of known vulnerabilities in
                         docker images/containers
   history               retrieve the analysis history for the docker images
+  monitor               perform the monitoring of anomalous activities in
+                        running docker containers
   start                 start the Dagda server
   vuln                  perform operations over your personal CVE, BID &
                         ExploitDB database
@@ -13,6 +15,7 @@ Dagda Commands:
 Optional Arguments:
   -h, --help            show this help message and exit
   -v, --version         show the version message and exit
+
 ```
 
 First, you must start the **Dagda** server, and then, before the **Dagda** CLI usage, you must set the next environment variables as you need:
@@ -25,12 +28,13 @@ In the next subsections, the dagda sub-commands will be described in depth.
    
    * [*check*](#check-sub-command)
    * [*history*](#history-sub-command)
+   * [*monitor*](#monitor-sub-command)
    * [*start*](#start-sub-command)
    * [*vuln*](#vuln-sub-command)
 
 ### *check* sub-command
 
-The main **Dagda** target is perform the analysis of known vulnerabilities in docker images/containers. That is way, **Dagda** supports both, docker images which can be in the local machine o in a remote docker registries and docker running containers. Below, the `dagda.py check` usage message is shown:
+One of the main **Dagda** targets is perform the static analysis of known vulnerabilities in docker images/containers. That is way, **Dagda** supports both, docker images which can be in the local machine o in a remote docker registries and docker running containers. Below, the `dagda.py check` usage message is shown:
 
 ```
 usage: dagda.py check [-h] [-i DOCKER_IMAGE] [-c CONTAINER_ID]
@@ -45,7 +49,7 @@ Optional Arguments:
                         the input docker container id
 ```
 
-For example, if you want perform an analysis over a docker image/container, you must type:
+For example, if you want perform an static analysis over a docker image/container, you must type:
 ```
     python3 dagda.py check -i jboss/wildfly
 ```
@@ -61,7 +65,7 @@ The analysis can take several minutes for finishing, so be patient. If you want 
 
 ### *history* sub-command
 
-When you use **Dagda** for performing analysis in docker images/containers in a CI environment, maybe you want to compare the reports performed in different times of a concrete docker image. That is way, the docker analysis history is supported by **Dagda**. Below, the `dagda.py history` usage message is shown:
+When you use **Dagda** for performing static analysis in docker images/containers in a CI environment or for monitoring running containers to detect anomalous activity, maybe you want to compare the reports performed in different times of a concrete docker image. That is way, the docker analysis history is supported by **Dagda**. Below, the `dagda.py history` usage message is shown:
 
 ```
 usage: dagda.py history [-h] IMAGE_NAME [--id REPORT_ID]
@@ -69,15 +73,15 @@ usage: dagda.py history [-h] IMAGE_NAME [--id REPORT_ID]
 Your personal docker security analyzer history.
 
 Positional Arguments:
-  IMAGE_NAME     the full analysis history for the requested docker image name
-                 will be shown ordered by descending date
+  IMAGE_NAME            the full analysis history for the requested docker image name
+                        will be shown ordered by descending date
 
 Optional Arguments:
   -h, --help            show this help message and exit
   --id REPORT_ID        the report with this id will be shown
 ```
 
-For example, if you want review the full history of a concrete docker analysis, you must type:
+For example, if you want review the full history of a concrete docker analysis, included all static analysis and all runtime monitoring, you must type:
 ```
     python3 dagda.py history <DOCKER_IMAGE_NAME_HERE>
 ```
@@ -176,6 +180,9 @@ On the other hand, if you have the `58667994ed253915723c50e7` analysis id for th
         }
     }
 ```
+
+### *monitor* sub-command
+TO-DO
 
 ### *start* sub-command
 
