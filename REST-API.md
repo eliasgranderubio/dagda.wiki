@@ -40,7 +40,8 @@ The following HTTP status codes are used throughout the API.
 <table style="width:100%"> 
   <tr>
     <td align="right">DESCRIPTION</td>
-    <td>Performs an analysis over a docker image.</td>
+    <td>Performs a static analysis of known vulnerabilities over a <br/>
+a docker image.</td>
   </tr>
   <tr>
     <td align="right">METHOD</td>
@@ -68,7 +69,8 @@ The following HTTP status codes are used throughout the API.
 <table style="width:100%"> 
   <tr>
     <td align="right">DESCRIPTION</td>
-    <td>Performs an analysis over a running docker container.</td>
+    <td>Performs a static analysis of known vulnerabilities over a <br/>
+running docker container.</td>
   </tr>
   <tr>
     <td align="right">METHOD</td>
@@ -98,7 +100,8 @@ The following HTTP status codes are used throughout the API.
 <table style="width:100%"> 
   <tr>
     <td align="right">DESCRIPTION</td>
-    <td>Gets the full analysis history for the requested docker image name.</td>
+    <td>Gets the full analysis history for the requested docker image <br/>
+name, included all static analysis and all runtime monitoring.</td>
   </tr>
   <tr>
     <td align="right">METHOD</td>
@@ -116,6 +119,33 @@ The following HTTP status codes are used throughout the API.
     <td align="right" valign="top">RETURNS</td>
     <td>HTTP/1.1 200 OK<pre>
 [
+   {
+      "id": "586f7631ed25396a829baaf4",
+      "image_name": "jboss/wildfly",
+      "timestamp": "2017-01-06 10:49:21.212508",
+      "status": "Completed",
+      "runtime_analysis": {
+         "container_id": "69dbf26ab368",
+         "start_timestamp": "2017-01-06 10:49:21.212508",
+         "stop_timestamp": "2017-01-06 10:50:16.343847",
+         "anomalous_activities_detected": {
+            "anomalous_counts_by_severity": {
+               "Warning": 2
+            },
+            "anomalous_activities_details": [{
+               "output": "10:49:47.492517329: Warning Unexpected setuid call by non-sudo, non-root program (user=&lt;NA> command=ping 8.8.8.8 uid=&lt;NA>) container=thirsty_spence (id=69dbf26ab368)",
+               "priority": "Warning",
+               "rule": "Non sudo setuid",
+               "time": "2017-01-06 10:49:47.492516"
+            }, {
+               "output": "10:49:53.181654702: Warning Unexpected setuid call by non-sudo, non-root program (user=&lt;NA> command=ping 8.8.4.4 uid=&lt;NA>) container=thirsty_spence (id=69dbf26ab368)",
+               "priority": "Warning",
+               "rule": "Non sudo setuid",
+               "time": "2017-01-06 10:49:53.181653"
+            }]
+         }
+      }
+   },
    {
       "id": "58667994ed253915723c50e7",
       "image_name": "jboss/wildfly",
@@ -217,8 +247,8 @@ The following HTTP status codes are used throughout the API.
 <table style="width:100%"> 
   <tr>
     <td align="right">DESCRIPTION</td>
-    <td>Starts to monitoring a running docker container<br/>
-for detecting anomalous activities.</td>
+    <td>Starts to monitoring a running docker container for detecting <br/>
+anomalous activities.</td>
   </tr>
   <tr>
     <td align="right">METHOD</td>
