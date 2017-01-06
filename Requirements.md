@@ -6,6 +6,7 @@ Before **Dagda** usage, you must have installed Python >= 3.4.5 and the next req
 * Pip3
   * PyMongo
   * Requests
+  * Python-dateutil
   * Joblib
   * Docker-py
   * Flask
