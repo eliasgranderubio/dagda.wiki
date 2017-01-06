@@ -8,6 +8,9 @@ At the moment, the REST API has the next services shown below:
    * [check/containers/&lt;string:container_id>](#checkcontainersstringcontainer_id)
 * **[*history* service](#history-service)**
    * [history/&lt;path:image_name>](#historypathimage_name)
+* **[*monitor* service](#monitor-service)**
+   * [monitor/containers/&lt;string:container_id>/start](#monitorcontainersstringcontainer_idstart)
+   * [monitor/containers/&lt;string:container_id>/stop](#monitorcontainersstringcontainer_idstop)
 * **[*vuln* service](#vuln-service)**
    * [vuln/init](#vulninit)
    * [vuln/init-status](#vulninit-status)
@@ -208,6 +211,12 @@ The following HTTP status codes are used throughout the API.
     </td>
   </tr>
 </table>
+
+### *monitor* service
+#### monitor/containers/&lt;string:container_id>/start
+TO-DO
+
+#### monitor/containers/&lt;string:container_id>/stop
 
 ### *vuln* service
 #### vuln/init
