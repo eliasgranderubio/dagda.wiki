@@ -182,7 +182,72 @@ On the other hand, if you have the `58667994ed253915723c50e7` analysis id for th
 ```
 
 ### *monitor* sub-command
-TO-DO
+Another of the main **Dagda** targets is perform the monitoring of runtime docker containers for detecting anomalous activities. Below, the `dagda.py monitor` usage message is shown:
+
+```
+usage: dagda.py monitor [-h] CONTAINER_ID [--start] [--stop]
+
+Your personal docker security monitor.
+
+Positional Arguments:
+  CONTAINER_ID          the input docker container id
+
+Optional Arguments:
+  -h, --help            show this help message and exit
+  --start               start the monitoring over the container with the input id
+  --stop                stop the monitoring over the container with the input id             
+```
+
+For example, if you want perform the monitoring over a running docker container, you must type:
+```
+    python3 dagda.py monitor 69dbf26ab368 --start
+```
+
+The expected output looks like as shown below:
+```
+	{
+      "id": "586f7631ed25396a829baaf4",
+      "image_name": "jboss/wildfly",
+      "msg": "Monitoring of docker container with id <69dbf26ab368> started"
+	}
+```
+You can stop the monitoring when you want if you type:
+```
+    python3 dagda.py monitor 69dbf26ab368 --stop
+```
+
+The expected output when you stop the monitoring over a running container looks like as shown below:
+```
+  {
+      "id": "586f7631ed25396a829baaf4",
+      "image_name": "jboss/wildfly",
+      "timestamp": "2017-01-06 10:49:21.212508",
+      "status": "Completed",
+      "runtime_analysis": {
+          "container_id": "69dbf26ab368",
+          "start_timestamp": "2017-01-06 10:49:21.212508",
+          "stop_timestamp": "2017-01-06 10:50:16.343847",
+          "anomalous_activities_detected": {
+              "anomalous_counts_by_severity": {
+                  "Warning": 2
+              },
+              "anomalous_activities_details": [{
+                  "output": "10:49:47.492517329: Warning Unexpected setuid call by non-sudo, non-root program (user=<NA> command=ping 8.8.8.8 uid=<NA>) container=thirsty_spence (id=69dbf26ab368)",
+                  "priority": "Warning",
+                  "rule": "Non sudo setuid",
+                  "time": "2017-01-06 10:49:47.492516"
+              }, {
+                  "output": "10:49:53.181654702: Warning Unexpected setuid call by non-sudo, non-root program (user=<NA> command=ping 8.8.4.4 uid=<NA>) container=thirsty_spence (id=69dbf26ab368)",
+                  "priority": "Warning",
+                  "rule": "Non sudo setuid",
+                  "time": "2017-01-06 10:49:53.181653"
+              }]
+          }
+      }
+  }
+```
+
+If you want review all your reports, see the [*history*](#history-sub-command) command.
 
 ### *start* sub-command
 
