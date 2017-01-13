@@ -32,7 +32,7 @@ The following HTTP status codes are used throughout the API.
 * `400` - Invalid request, missing or invalid data.
 * `404` - Invalid path or requested resource not found.
 * `500` - Internal server error. An internal error has occurred, try again later. If the error persists, report a bug.
-* `503` - Some Dagda service is down. Review Dagda logs.
+* `503` - Some **Dagda** service is down. Review **Dagda** logs.
 
 ## REST API Services
 
