@@ -46,18 +46,10 @@ For fixing this issue, you must set your `dockerd` log driver like `--log-driver
 
 ## Install the kernel headers in the host OS 
 
-**Dagda** is integrated with [Sysdig Falco](http://www.sysdig.org/falco/) for monitoring runtime docker containers to detect anomalous activities, so if you have not installed the kernel headers in the host OS, the error you get might be like this:
+**Dagda** is integrated with [Sysdig Falco](http://www.sysdig.org/falco/) for monitoring runtime docker containers to detect anomalous activities, so if you have not installed the kernel headers in the host OS, the error you get in logs might be like this:
 ```
-Traceback (most recent call last):
-  File "dagda.py", line 98, in <module>
-    main(DagdaCLIParser())
-  File "dagda.py", line 40, in main
-    ds.run()
-  File "/home/egrande/workspace/github/dagda/dagda/api/dagda_server.py", line 59, in run
-    self.sysdig_falco_monitor.pre_check()
-  File "/home/egrande/workspace/github/dagda/dagda/analysis/runtime/sysdig_falco_monitor.py", line 43, in pre_check
-    raise OSError('Error: The kernel headers are not installed in the host operating system.')
-OSError: Error: The kernel headers are not installed in the host operating system.
+<2017-01-13 17:06:21,072> <ERROR> <DagdaServer> <dagda_server:64> <...>
+<2017-01-13 17:06:21,073> <WARNING> <DagdaServer> <dagda_server:65> <Runtime behaviour monitor disabled.>
 ```
 
 For fixing this issue, the kernel headers must be installed in the host operating system, before running **Dagda**.
