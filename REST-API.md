@@ -6,6 +6,9 @@ At the moment, the REST API has the next services shown below:
 * **[*check* service](#check-service)**
    * [check/images/&lt;path:image_name>](#checkimagespathimage_name)
    * [check/containers/&lt;string:container_id>](#checkcontainersstringcontainer_id)
+* **[*docker* service](#docker-service)**
+   * [docker/images](#dockerimages)
+   * [docker/containers](#dockercontainers)
 * **[*history* service](#history-service)**
    * [history/&lt;path:image_name>](#historypathimage_name)
 * **[*monitor* service](#monitor-service)**
@@ -92,6 +95,91 @@ running docker container.</td>
     "id": "58667994ed253915723c50e7",
     "msg": "Accepted the analysis of &lt;IMAGE_NAME> with id: &lt;CONTAINER_ID>"
 }</pre>
+    </td>
+  </tr>
+</table>
+
+### *docker* service
+#### docker/images
+<table style="width:100%"> 
+  <tr>
+    <td align="right">DESCRIPTION</td>
+    <td>Gets all docker images.</td>
+  </tr>
+  <tr>
+    <td align="right">METHOD</td>
+    <td>GET</td>
+  </tr>
+  <tr>
+    <td align="right">URL</td>
+    <td>docker/images</td>
+  </tr>
+  <tr>
+    <td align="right">PARAMETERS</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td align="right" valign="top">RETURNS</td>
+    <td>HTTP/1.1 200 OK<pre>
+[{
+	"created": "2017-01-08 10:59:37",
+	"id": "f846515186f0",
+	"size": "96.2MB",
+	"tags": ["dagda_dagda:latest"]
+}, {
+	"created": "2016-12-27 21:39:19",
+	"id": "0eb0091592b3",
+	"size": "78.5MB",
+	"tags": ["python:3.4.5-alpine"]
+}, {
+	"created": "2016-12-22 23:25:19",
+	"id": "285353e9835d",
+	"size": "330.0MB",
+	"tags": ["sysdig/falco:latest"]
+}, {
+	"created": "2016-11-30 22:08:11",
+	"id": "86e302671af4",
+	"size": "383.3MB",
+	"tags": ["mongo:latest"]
+}]</pre>
+    </td>
+  </tr>
+</table>
+
+#### docker/containers
+<table style="width:100%"> 
+  <tr>
+    <td align="right">DESCRIPTION</td>
+    <td>Gets all running docker containers.</td>
+  </tr>
+  <tr>
+    <td align="right">METHOD</td>
+    <td>GET</td>
+  </tr>
+  <tr>
+    <td align="right">URL</td>
+    <td>docker/containers</td>
+  </tr>
+  <tr>
+    <td align="right">PARAMETERS</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td align="right" valign="top">RETURNS</td>
+    <td>HTTP/1.1 200 OK<pre>
+[{
+	"created": "2017-01-14 13:32:51",
+	"id": "1f24adfd7949",
+	"image": "mongo",
+	"name": "compassionate_bohr",
+	"status": "running"
+}, {
+	"created": "2017-01-14 13:31:37",
+	"id": "9b2c4fe055bc",
+	"image": "sysdig/falco",
+	"name": "adoring_shaw",
+	"status": "running"
+}]</pre>
     </td>
   </tr>
 </table>
