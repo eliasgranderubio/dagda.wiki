@@ -1,10 +1,11 @@
 **Dagda** has a single CLI that allows to perform several sub-commands. Each sub-command has a single target, such as perform the static analysis of known vulnerabilities in docker images/containers, perform monitoring over running containers for detecting anomalous activities, retrieve the analysis history of a concrete docker image/container or perform queries over the CVEs, BIDs & Exploits database which **Dagda** needs for working. Below, the `dagda.py` usage message is shown:
 ```
-usage: dagda.py [--version] [--help] <command> [args]
+usage: usage: dagda.py [--version] [--help] <command> [args]
 
 Dagda Commands:
   check                 perform the analysis of known vulnerabilities in
                         docker images/containers
+  docker                list all docker images/containers
   history               retrieve the analysis history for the docker images
   monitor               perform the monitoring of anomalous activities in
                         running docker containers
@@ -15,7 +16,6 @@ Dagda Commands:
 Optional Arguments:
   -h, --help            show this help message and exit
   -v, --version         show the version message and exit
-
 ```
 
 First, you must start the **Dagda** server, and then, before the **Dagda** CLI usage, you must set the next environment variables as you need:
@@ -27,6 +27,7 @@ First, you must start the **Dagda** server, and then, before the **Dagda** CLI u
 In the next subsections, the dagda sub-commands will be described in depth.
    
    * [*check*](#check-sub-command)
+   * [*docker*](#docker-sub-command)
    * [*history*](#history-sub-command)
    * [*monitor*](#monitor-sub-command)
    * [*start*](#start-sub-command)
@@ -62,6 +63,24 @@ The expected output looks like as shown below:
     }
 ```
 The analysis can take several minutes for finishing, so be patient. If you want review the analysis report, see the [*history*](#history-sub-command) command.
+
+### *docker* sub-command
+
+**Dagda** has a simple docker sub-command for listing all docker images/containers. Below, the `dagda.py docker` usage message is shown:
+```
+usage: usage: dagda.py docker [-h] <command>
+
+Your personal docker API.
+
+Dagda Commands:
+  containers            list all running docker containers
+  images                list all docker images
+
+Optional Arguments:
+  -h, --help            show this help message and exit
+```
+
+If you want review the expected output for each command, see the [*docker service*](https://github.com/eliasgranderubio/dagda/wiki/REST-API#docker-service) REST API.
 
 ### *history* sub-command
 
