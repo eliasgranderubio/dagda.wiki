@@ -68,13 +68,14 @@ The analysis can take several minutes for finishing, so be patient. If you want 
 When you use **Dagda** for performing static analysis in docker images/containers in a CI environment or for monitoring running containers to detect anomalous activity, maybe you want to compare the reports performed in different times of a concrete docker image. That is way, the docker analysis history is supported by **Dagda**. Below, the `dagda.py history` usage message is shown:
 
 ```
-usage: dagda.py history [-h] IMAGE_NAME [--id REPORT_ID]
+usage: dagda.py history [-h] [IMAGE_NAME] [--id REPORT_ID]
 
 Your personal docker security analyzer history.
 
 Positional Arguments:
   IMAGE_NAME            the full analysis history for the requested docker image name
-                        will be shown ordered by descending date
+                        will be shown ordered by descending date. If the image name is
+                        not present, a full analysis history resume will be shown
 
 Optional Arguments:
   -h, --help            show this help message and exit
@@ -179,6 +180,35 @@ On the other hand, if you have the `58667994ed253915723c50e7` analysis id for th
             }
         }
     }
+```
+
+Finally, if you want retrieve a resume of the full history including static and runtime analysis, you must type `python3 dagda.py history` (without any arguments). The expected output looks like as shown below:
+```
+    [{
+        "anomalies": 0,
+        "image_name": "jboss/wildfly",
+        "libs_vulns": 9,
+        "os_vulns": 42,
+        "reportid": "58790707ed253944951ec5ba",
+        "start_date": "2017-01-13 17:01:09.072675",
+        "status": "Completed"
+    }, {
+        "anomalies": 0,
+        "image_name": "mongo",
+        "libs_vulns": 0,
+        "os_vulns": 0,
+        "reportid": "58790611ed25393b1b299558",
+        "start_date": "2017-01-13 16:53:37.001113",
+        "status": "Analyzing"
+    }, {
+        "anomalies": 2,
+        "image_name": "jboss/wildfly",
+        "libs_vulns": 0,
+        "os_vulns": 0,
+        "reportid": "586f7a48ed25397777c67dea",
+        "start_date": "2017-01-06 11:06:48.541235",
+        "status": "Monitoring"
+    }]
 ```
 
 ### *monitor* sub-command
