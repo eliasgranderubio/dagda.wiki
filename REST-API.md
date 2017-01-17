@@ -10,6 +10,7 @@ At the moment, the REST API has the next services shown below:
    * [docker/images](#dockerimages)
    * [docker/containers](#dockercontainers)
 * **[*history* service](#history-service)**
+   * [history](#history)
    * [history/&lt;path:image_name>](#historypathimage_name)
 * **[*monitor* service](#monitor-service)**
    * [monitor/containers/&lt;string:container_id>/start](#monitorcontainersstringcontainer_idstart)
@@ -185,6 +186,56 @@ running docker container.</td>
 </table>
 
 ### *history* service
+#### history
+<table style="width:100%"> 
+  <tr>
+    <td align="right">DESCRIPTION</td>
+    <td>Gets the full analysis history.</td>
+  </tr>
+  <tr>
+    <td align="right">METHOD</td>
+    <td>GET</td>
+  </tr>
+  <tr>
+    <td align="right">URL</td>
+    <td>history</td>
+  </tr>
+  <tr>
+    <td align="right">PARAMETERS</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td align="right" valign="top">RETURNS</td>
+    <td>HTTP/1.1 200 OK<pre>
+[{
+	"anomalies": 0,
+	"image_name": "jboss/wildfly",
+	"libs_vulns": 9,
+	"os_vulns": 42,
+	"reportid": "58790707ed253944951ec5ba",
+	"start_date": "2017-01-13 17:01:09.072675",
+	"status": "Completed"
+}, {
+	"anomalies": 0,
+	"image_name": "mongo",
+	"libs_vulns": 0,
+	"os_vulns": 0,
+	"reportid": "58790611ed25393b1b299558",
+	"start_date": "2017-01-13 16:53:37.001113",
+	"status": "Analyzing"
+}, {
+	"anomalies": 2,
+	"image_name": "jboss/wildfly",
+	"libs_vulns": 0,
+	"os_vulns": 0,
+	"reportid": "586f7a48ed25397777c67dea",
+	"start_date": "2017-01-06 11:06:48.541235",
+	"status": "Monitoring"
+}]</pre>
+    </td>
+  </tr>
+</table>
+
 #### history/&lt;path:image_name>
 <table style="width:100%"> 
   <tr>
