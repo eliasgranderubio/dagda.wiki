@@ -48,8 +48,8 @@ For fixing this issue, you must set your `dockerd` log driver like `--log-driver
 
 **Dagda** is integrated with [Sysdig Falco](http://www.sysdig.org/falco/) for monitoring runtime docker containers to detect anomalous activities, so if you have not installed the kernel headers in the host OS, the error you get in logs might be like this:
 ```
-<2017-01-13 17:06:21,072> <ERROR> <DagdaServer> <dagda_server:64> <...>
-<2017-01-13 17:06:21,073> <WARNING> <DagdaServer> <dagda_server:65> <Runtime behaviour monitor disabled.>
+<2017-01-13 17:06:21,072> <ERROR> <DagdaServer> <dagda_server> <...>
+<2017-01-13 17:06:21,073> <WARNING> <DagdaServer> <dagda_server> <Runtime behaviour monitor disabled.>
 ```
 
 For fixing this issue, the kernel headers must be installed in the host operating system, before running **Dagda**.
