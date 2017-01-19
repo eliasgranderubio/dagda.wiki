@@ -2,6 +2,8 @@
 
 The following features are already implemented and included in the 0.5.0 release.
 * Added [Sysdig Falco](http://www.sysdig.org/falco/) for monitoring runtime docker containers to detect anomalous activities 
+* Created **Dagda** logger
+* Bug fixing
 
 ## 0.4.0 (Released)
 
