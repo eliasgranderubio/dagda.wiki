@@ -306,6 +306,7 @@ If you want review all your reports, see the [*history*](#history-sub-command) c
 ```
 usage: dagda.py start [-h] [--server_host SERVER_HOST] [--server_port SERVER_PORT]
                   [--mongodb_host MONGODB_HOST] [--mongodb_port MONGODB_PORT]
+                  [--falco_rules_file RULES_FILE]
 
 The Dagda server.
 
@@ -323,6 +324,9 @@ Optional Arguments:
   -mp MONGODB_PORT, --mongodb_port MONGODB_PORT
                         port where the MongoDB is listening. By default, the
                         MongoDB port is set to 27017
+  --falco_rules_file    sysdig/falco custom rules file (See 'Falco Rules' wiki
+                        page [https://github.com/draios/falco/wiki/Falco-Rules]
+                        for details)
 ```
 
 If you want know the **Dagda** REST API, see the [REST API](https://github.com/eliasgranderubio/dagda/wiki/REST-API) wiki page.
