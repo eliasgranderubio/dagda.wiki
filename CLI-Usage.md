@@ -231,7 +231,7 @@ Finally, if you want retrieve a resume of the full history including static and 
 ```
 
 ### *monitor* sub-command
-Another of the main **Dagda** targets is perform the monitoring of runtime docker containers for detecting anomalous activities. Below, the `dagda.py monitor` usage message is shown:
+Another of the main **Dagda** targets is perform the monitoring of running docker containers for detecting anomalous activities. Below, the `dagda.py monitor` usage message is shown:
 
 ```
 usage: dagda.py monitor [-h] CONTAINER_ID [--start] [--stop]
