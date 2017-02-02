@@ -1,4 +1,8 @@
-## 0.5.0 (Work in progress)
+## 0.6.0 (Work in progress)
+
+Dagda 0.6.0 is currently in the planning phase.
+
+## 0.5.0 (Released)
 
 The following features are already implemented and included in the 0.5.0 release.
 * Added [Sysdig Falco](http://www.sysdig.org/falco/) for monitoring runtime docker containers to detect anomalous activities 
