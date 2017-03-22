@@ -62,3 +62,5 @@ After that, run the command `/usr/lib/dkms/dkms_autoinstaller start` is recommen
 ```
 rmmod: ERROR: Module sysdig_probe is not currently loaded
 ```
+
+**Important to note:** In some distributions it has been detected that the previous error persits even though the previous steps have been done. In this case, you must install [Sysdig](http://www.sysdig.org/) manually for fixing it, so if you need instructions for Sysdig installation, see the [How-to install Sysdig for Linux](https://github.com/draios/sysdig/wiki/How-to-Install-Sysdig-for-Linux) page.
