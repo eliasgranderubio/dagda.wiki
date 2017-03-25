@@ -694,7 +694,55 @@ anomalous activities.</td>
 </table>
 
 #### vuln/cve/&lt;string:cve_id>/details
-TO-DO
+<table style="width:100%"> 
+  <tr>
+    <td align="right">DESCRIPTION</td>
+    <td>Gets the CVE vulnerability details.</td>
+  </tr>
+  <tr>
+    <td align="right">METHOD</td>
+    <td>GET</td>
+  </tr>
+  <tr>
+    <td align="right">URL</td>
+    <td>vuln/cve/&lt;string:cve_id>/details</td>
+  </tr>
+  <tr>
+    <td align="right">PARAMETERS</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td align="right" valign="top">RETURNS</td>
+    <td>HTTP/1.1 200 OK<pre>
+[
+   {
+      "cveid": "CVE-2009-2890",
+      "cvss_access_complexity": "Medium",
+      "cvss_access_vector": "Network",
+      "cvss_authentication": "None required",
+      "cvss_availability_impact": "None",
+      "cvss_base": 4.3,
+      "cvss_confidentiality_impact": "None",
+      "cvss_exploit": 8.6,
+      "cvss_impact": 2.9,
+      "cvss_integrity_impact": "Partial",
+      "cvss_vector": [
+         "AV:N",
+         "AC:M",
+         "Au:N",
+         "C:N",
+         "I:P",
+         "A:N"
+      ],
+      "cweid": "CWE-79",
+      "mod_date": "20-08-2009",
+      "pub_date": "20-08-2009",
+      "summary": "Cross-site scripting (XSS) vulnerability in results.php in PHP Scripts Now Riddles allows remote attackers to inject arbitrary web script or HTML via the searchquery parameter."
+   }
+]</pre>
+    </td>
+  </tr>
+</table>
 
 #### vuln/exploit/&lt;int:exploit_id>
 <table style="width:100%"> 
