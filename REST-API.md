@@ -71,6 +71,7 @@ a docker image.</td>
     </td>
   </tr>
 </table>
+
 #### check/containers/&lt;string:container_id>
 <table style="width:100%"> 
   <tr>
@@ -495,6 +496,7 @@ anomalous activities.</td>
     </td>
   </tr>
 </table>
+
 #### vuln/init-status
 <table style="width:100%"> 
   <tr>
@@ -523,6 +525,7 @@ anomalous activities.</td>
     </td>
   </tr>
 </table>
+
 #### vuln/bid/&lt;int:bid_id>
 <table style="width:100%"> 
   <tr>
@@ -557,6 +560,7 @@ anomalous activities.</td>
     </td>
   </tr>
 </table>
+
 #### vuln/cve/&lt;string:cve_id>
 <table style="width:100%"> 
   <tr>
@@ -595,6 +599,7 @@ anomalous activities.</td>
     </td>
   </tr>
 </table>
+
 #### vuln/cve/&lt;string:cve_id>/details
 TO-DO
 
@@ -632,6 +637,7 @@ TO-DO
     </td>
   </tr>
 </table>
+
 #### vuln/products/&lt;string:product>(/&lt;string:version>)
 <table style="width:100%"> 
   <tr>
