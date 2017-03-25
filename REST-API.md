@@ -20,6 +20,7 @@ At the moment, the REST API has the next services shown below:
    * [vuln/init-status](#vulninit-status)
    * [vuln/bid/&lt;int:bid_id>](#vulnbidintbid_id)
    * [vuln/cve/&lt;string:cve_id>](#vulncvestringcve_id)
+   * [vuln/cve/&lt;string:cve_id>/details](#vulncvestringcve_iddetails)
    * [vuln/exploit/&lt;int:exploit_id>](#vulnexploitintexploit_id)
    * [vuln/products/&lt;string:product>(/&lt;string:version>)](#vulnproductsstringproductstringversion)
 
@@ -594,6 +595,9 @@ anomalous activities.</td>
     </td>
   </tr>
 </table>
+#### vuln/cve/&lt;string:cve_id>/details
+TO-DO
+
 #### vuln/exploit/&lt;int:exploit_id>
 <table style="width:100%"> 
   <tr>
