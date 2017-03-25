@@ -294,91 +294,184 @@ name, included all static analysis and all runtime monitoring.</td>
       "status": "Completed",
       "timestamp": "2016-12-14 13:17:12.802486",
       "static_analysis": {
-          "os_packages": {
-             "total_os_packages": 182,
-             "vuln_os_packages": 41,
-             "ok_os_packages": 141,
-             "os_packages_details": [
-                {
-                   "product": "sed",
-                   "version": "4.2.2",
-                   "is_vulnerable": false,
-                   "vulnerabilities": []
-                },
-                {
-                   "product": "grep",
-                   "version": "2.20",
-                   "is_vulnerable": true,
-                   "vulnerabilities": [
-                      "CVE-2015-1345"
-                   ]
-                },
-                {
-                   "product": "lua",
-                   "version": "5.1.4",
-                   "is_vulnerable": true,
-                   "vulnerabilities": [
-                      "CVE-2014-5461",
-                      "BID-34237"
-                   ]
-                },
-                [...]
-                , {
-                   "product": "sqlite",
-                   "version": "3.7.17",
-                   "is_vulnerable": false,
-                   "vulnerabilities": []
-                }
-             ]
-          },
-          "prog_lang_dependencies": {
-             "vuln_dependencies": 9,
+         "os_packages": {
+            "total_os_packages": 182,
+            "vuln_os_packages": 41,
+            "ok_os_packages": 141,
+            "os_packages_details": [
+               {
+                  "product": "sed",
+                  "version": "4.2.2",
+                  "is_vulnerable": false,
+                  "vulnerabilities": []
+               },
+               {
+                  "product": "grep",
+                  "version": "2.20",
+                  "is_vulnerable": true,
+                  "vulnerabilities": [
+                     {
+                        "CVE-2015-1345": {
+                           "cveid": "CVE-2015-1345",
+                           "cvss_access_complexity": "Low",
+                           "cvss_access_vector": "Local access",
+                           "cvss_authentication": "None required",
+                           "cvss_availability_impact": "Partial",
+                           "cvss_base": 2.1,
+                           "cvss_confidentiality_impact": "None",
+                           "cvss_exploit": 3.9,
+                           "cvss_impact": 2.9,
+                           "cvss_integrity_impact": "None",
+                           "cvss_vector": [
+                              "AV:L",
+                              "AC:L",
+                              "Au:N",
+                              "C:N",
+                              "I:N",
+                              "A:P"
+                           ],
+                           "cweid": "CWE-119",
+                           "mod_date": "23-12-2016",
+                           "pub_date": "12-02-2015",
+                           "summary": "The bmexec_trans function in kwset.c in grep 2.19 through 2.21 allows local users to cause a denial of service (out-of-bounds heap read and crash) via crafted input when using the -F option."
+                        }
+                     }
+                  ]
+               },
+               {
+                  "is_vulnerable": true,
+                  "product": "lua",
+                  "version": "5.1.4",
+                  "vulnerabilities": [
+                     {
+                        "CVE-2014-5461": {
+                           "cveid": "CVE-2014-5461",
+                           "cvss_access_complexity": "Low",
+                           "cvss_access_vector": "Network",
+                           "cvss_authentication": "None required",
+                           "cvss_availability_impact": "Partial",
+                           "cvss_base": 5.0,
+                           "cvss_confidentiality_impact": "None",
+                           "cvss_exploit": 10.0,
+                           "cvss_impact": 2.9,
+                           "cvss_integrity_impact": "None",
+                           "cvss_vector": [
+                              "AV:N",
+                              "AC:L",
+                              "Au:N",
+                              "C:N",
+                              "I:N",
+                              "A:P"
+                           ],
+                           "cweid": "CWE-119",
+                           "mod_date": "06-01-2017",
+                           "pub_date": "04-09-2014",
+                           "summary": "Buffer overflow in the vararg functions in ldo.c in Lua 5.1 through 5.2.x before 5.2.3 allows context-dependent attackers to cause a denial of service (crash) via a small number of arguments to a function with a large number of fixed arguments."
+                        }
+                     },
+                     {
+                        "BID-34237": ""
+                     }
+                  ]
+               },
+               [...]
+               , {
+                  "is_vulnerable": false,
+                  "product": "sqlite",
+                  "version": "3.7.17",
+                  "vulnerabilities": []
+               }
+            ]
+         },
+         "prog_lang_dependencies": {
+            "vuln_dependencies": 9,
              "dependencies_details": {
                 "java": [
                    {
                       "product": "xalan-java",
                       "version": "2.5.2",
                       "vulnerabilities": [
-                         "CVE-2014-0107",
-                         "BID-30591",
-                         "BID-32862",
-                         "BID-66397"
-                      ]
-                   },
-                   {
-                      "product": "jboss_wildfly_application_server",
-                      "version": "-",
-                      "vulnerabilities": [
-                         "CVE-2014-0018"
-                      ]
-                   },
-                   [...]
-                   , {
-                      "product": "jboss_weld",
-                      "version": "3.0.0",
-                      "vulnerabilities": [
-                         "CVE-2014-8122",
-                         "BID-74252"
-                      ]
-                   }
-                ],
-                "js": [],
-                "nodejs": [],
-                "php": [],
-                "python": [
-                   {
-                      "product": "lxml",
-                      "version": "1.0.1",
-                      "vulnerabilities": [
-                         "CVE-2014-3146"
-                      ]
-                   }
-                ],
-                "ruby": []
+                         {
+                            "CVE-2014-0107": {
+                               "cveid": "CVE-2014-0107",
+                               "cvss_access_complexity": "Low",
+                               "cvss_access_vector": "Network",
+                               "cvss_authentication": "None required",
+                               "cvss_availability_impact": "Partial",
+                               "cvss_base": 7.5,
+                               "cvss_confidentiality_impact": "Partial",
+                               "cvss_exploit": 10.0,
+                               "cvss_impact": 6.4,
+                               "cvss_integrity_impact": "Partial",
+                               "cvss_vector": [
+                                  "AV:N",
+                                  "AC:L",
+                                  "Au:N",
+                                  "C:P",
+                                  "I:P",
+                                  "A:P"
+                               ],
+                               "cweid": "CWE-264",
+                               "mod_date": "06-01-2017",
+                               "pub_date": "15-04-2014",
+                               "summary": "The TransformerFactory in Apache Xalan-Java before 2.7.2 does not properly restrict access to certain properties when FEATURE_SECURE_PROCESSING is enabled, which allows remote attackers to bypass expected restrictions and load arbitrary classes or access external resources via a crafted (1) xalan:content-header, (2) xalan:entities, (3) xslt:content-header, or (4) xslt:entities property, or a Java property that is bound to the XSLT 1.0 system-property function."
+                               }
+                            },
+                            {
+                               "BID-30591": ""
+                            },
+                            {
+                               "BID-32862": ""
+                            },
+                            {
+                               "BID-66397": ""
+                            }
+                         ]
+                      },
+                      [...] 
+                   ],
+                   "js": [],
+                   "nodejs": [],
+                   "php": [],
+                   "python": [
+                      {
+                         "product": "lxml",
+                         "version": "1.0.1",
+                         "vulnerabilities": [
+                            {
+                               "CVE-2014-3146": {
+                                  "cveid": "CVE-2014-3146",
+                                  "cvss_access_complexity": "Medium",
+                                  "cvss_access_vector": "Network",
+                                  "cvss_authentication": "None required",
+                                  "cvss_availability_impact": "None",
+                                  "cvss_base": 4.3,
+                                  "cvss_confidentiality_impact": "None",
+                                  "cvss_exploit": 8.6,
+                                  "cvss_impact": 2.9,
+                                  "cvss_integrity_impact": "Partial",
+                                  "cvss_vector": [
+                                     "AV:N",
+                                     "AC:M",
+                                     "Au:N",
+                                     "C:N",
+                                     "I:P",
+                                     "A:N"
+                                  ],
+                                  "cweid": "CWE-0",
+                                  "mod_date": "14-04-2015",
+                                  "pub_date": "14-05-2014",
+                                  "summary": "Incomplete blacklist vulnerability in the lxml.html.clean module in lxml before 3.3.5 allows remote attackers to conduct cross-site scripting (XSS) attacks via control characters in the link scheme to the clean_html function."
+                               }
+                            }
+                         ]
+                     }
+                 ],
+                 "ruby": []
              }
           }
        }
-   }
+    }
 ]</pre>
     </td>
   </tr>
@@ -408,7 +501,7 @@ anomalous activities.</td>
     <td align="right" valign="top">RETURNS</td>
     <td>HTTP/1.1 202 Accepted<pre>
 {
-	"id": "586f7631ed25396a829baaf4", 
+    "id": "586f7631ed25396a829baaf4", 
     "image_name": "jboss/wildfly", 
     "msg": "Monitoring of docker container with id &lt;69dbf26ab368> started"
 }</pre>
