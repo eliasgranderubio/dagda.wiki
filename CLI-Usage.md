@@ -466,26 +466,38 @@ If you want review all your reports, see the [*history*](#history-sub-command) c
 ```
 usage: dagda.py start [-h] [--server_host SERVER_HOST] [--server_port SERVER_PORT]
                   [--mongodb_host MONGODB_HOST] [--mongodb_port MONGODB_PORT]
-                  [--mongodb_ssl] [--falco_rules_file RULES_FILE]
+                  [--mongodb_ssl] [--mongodb_user MONGODB_USER] [--mongodb_pass MONGODB_PASS]
+                  [--falco_rules_file RULES_FILE]
 
 The Dagda server.
 
 Optional Arguments:
   -h, --help            show this help message and exit
+
   -s SERVER_HOST, --server_host SERVER_HOST
                         address/interface where the server binds itself. By
                         default, Dagda server binds to '127.0.0.1'
+
   -p SERVER_PORT, --server_port SERVER_PORT
                         port where the server binds itself. By default, the
                         Dagda server port is 5000
+
   -m MONGODB_HOST, --mongodb_host MONGODB_HOST
                         address/interface where the MongoDB is listening. By
                         default, MongoDB server is set to '127.0.0.1'
+
   -mp MONGODB_PORT, --mongodb_port MONGODB_PORT
                         port where the MongoDB is listening. By default, the
                         MongoDB port is set to 27017
+
   --mongodb_ssl         creates the connection to the MongoDB server using
                         SSL/TLS. By default, SSL/TLS connection is disabled
+
+  --mongodb_user        username for basic authentication with MongoDB. By
+                        default, authentication is disabled
+  --mongodb_pass        password for basic authentication with MongoDB. By
+                        default, authentication is disabled
+
   --falco_rules_file    sysdig/falco custom rules file (See 'Falco Rules' wiki
                         page [https://github.com/draios/falco/wiki/Falco-Rules]
                         for details)
