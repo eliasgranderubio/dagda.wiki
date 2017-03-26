@@ -1,4 +1,4 @@
-Before **Dagda** usage, you must have installed Python >= 3.3.X and the next requirements:
+Before **Dagda** usage, you must have installed the next requirements:
 
 * Python 3.3.X or later
 * MongoDB 2.4 or later
