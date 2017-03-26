@@ -1,6 +1,7 @@
 ## 0.6.0 (Work in progress)
 
 The following features are already implemented and included in the 0.6.0 release.
+* Added support for SSL/TLS and basic authentication for MongoDB client
 * Bug fixing
 
 ## 0.5.0 (Released)
