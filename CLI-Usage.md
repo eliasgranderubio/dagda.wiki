@@ -466,7 +466,8 @@ If you want review all your reports, see the [*history*](#history-sub-command) c
 ```
 usage: dagda.py start [-h] [--server_host SERVER_HOST] [--server_port SERVER_PORT]
                   [--mongodb_host MONGODB_HOST] [--mongodb_port MONGODB_PORT]
-                  [--mongodb_ssl] [--mongodb_user MONGODB_USER] [--mongodb_pass MONGODB_PASS]
+                  [--mongodb_ssl] [--mongodb_user MONGODB_USER] 
+                  [--mongodb_pass MONGODB_PASS]
                   [--falco_rules_file RULES_FILE]
 
 The Dagda server.
