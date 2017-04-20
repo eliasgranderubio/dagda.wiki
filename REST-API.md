@@ -22,6 +22,7 @@ At the moment, the REST API has the next services shown below:
    * [vuln/cve/&lt;string:cve_id>](#vulncvestringcve_id)
    * [vuln/cve/&lt;string:cve_id>/details](#vulncvestringcve_iddetails)
    * [vuln/exploit/&lt;int:exploit_id>](#vulnexploitintexploit_id)
+   * [vuln/exploit/&lt;int:exploit_id>/details](#vulnexploitintexploit_iddetails)
    * [vuln/products/&lt;string:product>(/&lt;string:version>)](#vulnproductsstringproductstringversion)
 
 ## Version Prefix
@@ -773,6 +774,40 @@ anomalous activities.</td>
     { 
     	"product" : "&lt;PRODUCT_NAME>", 
         "version" : "&lt;PRODUCT_VERSION>"
+    }
+]</pre>
+    </td>
+  </tr>
+</table>
+
+#### vuln/exploit/&lt;int:exploit_id>/details
+<table style="width:100%"> 
+  <tr>
+    <td align="right">DESCRIPTION</td>
+    <td>Gets the exploit details.</td>
+  </tr>
+  <tr>
+    <td align="right">METHOD</td>
+    <td>GET</td>
+  </tr>
+  <tr>
+    <td align="right">URL</td>
+    <td>vuln/exploit/&lt;int:exploit_id>/details</td>
+  </tr>
+  <tr>
+    <td align="right">PARAMETERS</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td align="right" valign="top">RETURNS</td>
+    <td>HTTP/1.1 200 OK<pre>
+[
+    {
+        "exploit_db_id": 113,
+        "description": "Microsoft Exchange Server 2000 - XEXCH50 Heap Overflow (PoC) (MS03-046)",
+        "platform": "windows",
+        "port": 0,
+        "type": "dos"
     }
 ]</pre>
     </td>
