@@ -514,7 +514,8 @@ On the other hand, you can perform queries over the database in the same way tha
 ```
 usage: dagda.py vuln [-h] [--init] [--init_status]
                   [--bid BID] [--cve CVE] [--cve_info CVE] [--exploit_db EXPLOIT_DB]
-                  [--product PRODUCT] [--product_version PRODUCT_VERSION]
+                  [--exploit_db_info EXPLOIT_DB] [--product PRODUCT] 
+                  [--product_version PRODUCT_VERSION]
 
 Your personal CVE, BID & ExploitDB database.
 
@@ -530,13 +531,19 @@ Optional Arguments:
                         CVEs, BIDs and exploits of your local database will be
                         updated.
   --init_status         retrieves the initialization status
+  
   --bid BID             all product with this BugTraq Id (BID) vulnerability
                         will be shown
+                        
   --cve CVE             all products with this CVE vulnerability will be shown
   --cve_info CVE        shows all details about this CVE vulnerability
+  
   --exploit_db EXPLOIT_DB
                         all products with this Exploit_DB Id vulnerability
                         will be shown
+  --exploit_db_info EXPLOIT_DB
+                        shows all details about this exploit
+                        
   --product PRODUCT     all CVE/BID vulnerabilities and exploits of this
                         product will be shown
   --product_version PRODUCT_VERSION
