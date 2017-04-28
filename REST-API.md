@@ -836,12 +836,73 @@ anomalous activities.</td>
     <td align="right" valign="top">RETURNS</td>
     <td>HTTP/1.1 200 OK<pre>
 [
-    "CVE-&lt;CVE_ID_1>",
-    "CVE-&lt;CVE_ID_2>", 
-    "CVE-&lt;CVE_ID_3>", 
-    "BID-&lt;BID_ID_1>", 
-    "BID-&lt;BID_ID_2>", 
-    "EXPLOIT_DB_ID-&lt;EXPLOIT_DB_ID_1>"
+  {
+     "CVE-&lt;CVE_ID_1>": {
+        "cveid": "CVE-&lt;CVE_ID_1>",
+        "cvss_access_complexity": "Medium",
+        "cvss_access_vector": "Network",
+        "cvss_authentication": "None required",
+        "cvss_availability_impact": "None",
+        "cvss_base": 4.3,
+        "cvss_confidentiality_impact": "None",
+        "cvss_exploit": 8.6,
+        "cvss_impact": 2.9,
+        "cvss_integrity_impact": "Partial",
+        "cvss_vector": [
+           "AV:N",
+           "AC:M",
+           "Au:N",
+           "C:N",
+           "I:P",
+           "A:N"
+        ],
+        "cweid": "CWE-79",
+        "mod_date": "20-08-2009",
+        "pub_date": "20-08-2009",
+        "summary": "Cross-site scripting (XSS) vulnerability ..."
+      }
+   },
+   {
+     "CVE-&lt;CVE_ID_2>": {
+        "cveid": "CVE-&lt;CVE_ID_2>",
+        "cvss_access_complexity": "Medium",
+        "cvss_access_vector": "Network",
+        "cvss_authentication": "None required",
+        "cvss_availability_impact": "None",
+        "cvss_base": 4.3,
+        "cvss_confidentiality_impact": "None",
+        "cvss_exploit": 8.6,
+        "cvss_impact": 2.9,
+        "cvss_integrity_impact": "Partial",
+        "cvss_vector": [
+           "AV:N",
+           "AC:M",
+           "Au:N",
+           "C:N",
+           "I:P",
+           "A:N"
+        ],
+        "cweid": "CWE-79",
+        "mod_date": "20-08-2009",
+        "pub_date": "20-08-2009",
+        "summary": "Cross-site scripting (XSS) vulnerability ..."
+      }
+   },
+   {
+      "BID-&lt;BID_ID_1>": ""
+   }, 
+   {
+      "BID-&lt;BID_ID_2>": ""
+   }, 
+   {
+      "EXPLOIT_DB_ID-&lt;EXPLOIT_DB_ID_1>": {
+        "exploit_db_id": 113,
+        "description": "Heap Overflow (PoC)",
+        "platform": "windows",
+        "port": 0,
+        "type": "dos"
+       }
+    }
 ]</pre>
     </td>
   </tr>
