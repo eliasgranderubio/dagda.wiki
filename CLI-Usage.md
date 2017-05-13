@@ -190,7 +190,14 @@ On the other hand, if you have the `58667994ed253915723c50e7` analysis id for th
                                 }
                             },
                             {
-                                "BID-34237": ""
+                                "BID-34237": {
+                                    "bugtraq_id": 34237,
+                                    "class": "Unknown",
+                                    "cve": [],
+                                    "local": "no",
+                                    "remote": "yes",
+                                    "title": "Lua Unspecified Bytecode Verifier Security Vulnerability"
+                                }
                             }
                         ]
                     },
@@ -238,13 +245,16 @@ On the other hand, if you have the `58667994ed253915723c50e7` analysis id for th
                                     }
                                 },
                                 {
-                                    "BID-30591": ""
-                                },
-                                {
-                                    "BID-32862": ""
-                                },
-                                {
-                                    "BID-66397": ""
+                                    "BID-66397": {
+                                        "bugtraq_id": 66397,
+                                        "class": "Input Validation Error",
+                                        "cve": [
+                                            "CVE-2014-0107"
+                                        ],
+                                        "local": "no",
+                                        "remote": "yes",
+                                        "title": "Apache Xalan-Java Library CVE-2014-0107 Security Bypass Vulnerability"
+                                    }
                                 }
                             ]
                         },
@@ -310,9 +320,6 @@ On the other hand, if you have the `58667994ed253915723c50e7` analysis id for th
                                         "pub_date": "13-02-2015",
                                         "summary": "Race condition in JBoss Weld before 2.2.8 and 3.x before 3.0.0 Alpha3 allows remote attackers to obtain information from a previous conversation via vectors related to a stale thread state."
                                     }
-                                },
-                                {
-                                    "BID-74252": ""
                                 }
                             ]
                         }
@@ -513,9 +520,9 @@ If you want know the **Dagda** REST API, see the [REST API](https://github.com/e
 On the other hand, you can perform queries over the database in the same way that **Dagda**. Below, the `dagda.py vuln` usage message is shown:
 ```
 usage: dagda.py vuln [-h] [--init] [--init_status]
-                  [--bid BID] [--cve CVE] [--cve_info CVE] [--exploit_db EXPLOIT_DB]
-                  [--exploit_db_info EXPLOIT_DB] [--product PRODUCT] 
-                  [--product_version PRODUCT_VERSION]
+                  [--bid BID] [--bid_info BID] [--cve CVE] [--cve_info CVE] 
+                  [--exploit_db EXPLOIT_DB] [--exploit_db_info EXPLOIT_DB] 
+                  [--product PRODUCT] [--product_version PRODUCT_VERSION]
 
 Your personal CVE, BID & ExploitDB database.
 
@@ -524,7 +531,7 @@ Optional Arguments:
   --init                initializes your local database with all CVEs provided
                         by NIST publications, all BugTraqs Ids (BIDs)
                         downloaded from the "http://www.securityfocus.com/"
-                        pages (See my project "bidDB_downloader"
+                        pages (See my "bidDB_downloader" project for details
                         [https://github.com/eliasgranderubio/bidDB_downloader]
                         for details) and all exploits from Offensive Security
                         Exploit Database. If this argument is present, all
@@ -534,6 +541,7 @@ Optional Arguments:
   
   --bid BID             all product with this BugTraq Id (BID) vulnerability
                         will be shown
+  --bid_info BID        shows all details about this BugTraq Id (BID)
                         
   --cve CVE             all products with this CVE vulnerability will be shown
   --cve_info CVE        shows all details about this CVE vulnerability
@@ -743,20 +751,39 @@ The expected output for the previous query is shown below:
             }
         },
         {
-            "BID-83610": ""
+            "BID-83610": {
+                "bugtraq_id": 83610,
+                "class": "Failure to Handle Exceptional Conditions",
+                "cve": [
+                    "CVE-2006-6493"
+                ],
+                "local": "no",
+                "remote": "yes",
+                "title": "OpenLDAP CVE-2006-6493 Remote Security Vulnerability"
+            }
         },
         {
-            "BID-83843": ""
+            "BID-83843": {
+                "bugtraq_id": 83843,
+                "class": "Failure to Handle Exceptional Conditions",
+                "cve": [
+                    "CVE-2006-2754"
+                ],
+                "local": "no",
+                "remote": "yes",
+                "title": "OpenLDAP CVE-2006-2754 Remote Security Vulnerability"
+            }
         }
     ]
 ```
 
 #### Database contents
 
-When you perform the `dagda.py vuln --init` command for populating the database, a MongoDB database called `vuln_database` is created. In this database there are 3 collections:
+When you perform the `dagda.py vuln --init` command for populating the database, a MongoDB database called `vuln_database` is created. In this database there are 6 collections:
 
 * cve (Common Vulnerabilities and Exposure items) - source NVD NIST
-   * cve_info (Extends the information about CVE items) - source NVD NIST
+   * cve_info (Extends the information about CVE items)
 * bid (BugTraqs Ids items from `http://www.securityfocus.com/`) - source [bidDB_downloader](https://github.com/eliasgranderubio/bidDB_downloader)
+   * bid_info (Extends the information about BugTraqs Ids items)
 * exploit_db (Offensive Security - Exploit Database) - source [Offensive Security](https://github.com/offensive-security/exploit-database)
-   * exploit_db_info (Extends the information about exploits) - source [Offensive Security](https://github.com/offensive-security/exploit-database)
+   * exploit_db_info (Extends the information about exploits)
