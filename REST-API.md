@@ -19,6 +19,7 @@ At the moment, the REST API has the next services shown below:
    * [vuln/init](#vulninit)
    * [vuln/init-status](#vulninit-status)
    * [vuln/bid/&lt;int:bid_id>](#vulnbidintbid_id)
+   * [vuln/bid/&lt;int:bid_id>/details](#vulnbidintbid_iddetails)
    * [vuln/cve/&lt;string:cve_id>](#vulncvestringcve_id)
    * [vuln/cve/&lt;string:cve_id>/details](#vulncvestringcve_iddetails)
    * [vuln/exploit/&lt;int:exploit_id>](#vulnexploitintexploit_id)
@@ -659,6 +660,43 @@ anomalous activities.</td>
     { 
     	"product" : "&lt;PRODUCT_NAME>", 
         "version" : "&lt;PRODUCT_VERSION>"
+    }
+]</pre>
+    </td>
+  </tr>
+</table>
+
+#### vuln/bid/&lt;int:bid_id>/details
+<table style="width:100%"> 
+  <tr>
+    <td align="right">DESCRIPTION</td>
+    <td>Gets the BID vulnerability details.</td>
+  </tr>
+  <tr>
+    <td align="right">METHOD</td>
+    <td>GET</td>
+  </tr>
+  <tr>
+    <td align="right">URL</td>
+    <td>vuln/bid/&lt;int:bid_id>/details</td>
+  </tr>
+  <tr>
+    <td align="right">PARAMETERS</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td align="right" valign="top">RETURNS</td>
+    <td>HTTP/1.1 200 OK<pre>
+[
+    {
+        "bugtraq_id": 15128,
+        "class": "Boundary Condition Error",
+        "cve": [
+            "CVE-2005-2978"
+        ],
+        "local": "no",
+        "remote": "yes",
+        "title": "NetPBM PNMToPNG Buffer Overflow Vulnerability"
     }
 ]</pre>
     </td>
