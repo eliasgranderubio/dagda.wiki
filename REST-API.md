@@ -371,8 +371,15 @@ name, included all static analysis and all runtime monitoring.</td>
                         }
                      },
                      {
-                        "BID-34237": ""
-                     }
+                        "BID-34237": {
+                           "bugtraq_id": 34237,
+                            "class": "Unknown",
+                            "cve": [],
+                            "local": "no",
+                            "remote": "yes",
+                            "title": "Lua Unspecified Bytecode Verifier Security Vulnerability"
+                         }
+                      }
                   ]
                },
                [...]
@@ -419,13 +426,16 @@ name, included all static analysis and all runtime monitoring.</td>
                                }
                             },
                             {
-                               "BID-30591": ""
-                            },
-                            {
-                               "BID-32862": ""
-                            },
-                            {
-                               "BID-66397": ""
+                               "BID-66397": {
+                                  "bugtraq_id": 66397,
+                                  "class": "Input Validation Error",
+                                  "cve": [
+                                     "CVE-2014-0107"
+                                  ],
+                                  "local": "no",
+                                  "remote": "yes",
+                                  "title": "Apache Xalan-Java Library CVE-2014-0107 Security Bypass Vulnerability"
+                               }
                             }
                          ]
                       },
@@ -889,14 +899,30 @@ anomalous activities.</td>
       }
    },
    {
-      "BID-&lt;BID_ID_1>": ""
+      "BID-&lt;BID_ID_1>": {
+        "bugtraq_id": &lt;BID_ID_1>,
+        "class": "Input Validation Error",
+         "cve": [],
+         "local": "yes",
+         "remote": "yes",
+         "title": "XSS ..."
+       }
    }, 
    {
-      "BID-&lt;BID_ID_2>": ""
+      "BID-&lt;BID_ID_66397>": {
+        "bugtraq_id": &lt;BID_ID_66397>,
+        "class": "Input Validation Error",
+         "cve": [
+           "CVE-2014-0107"
+         ],
+         "local": "no",
+         "remote": "yes",
+         "title": "Apache Xalan-Java Library ... Bypass Vulnerability"
+       }
    }, 
    {
-      "EXPLOIT_DB_ID-&lt;EXPLOIT_DB_ID_1>": {
-        "exploit_db_id": 113,
+      "EXPLOIT_DB_ID-&lt;EXPLOIT_DB_ID_113>": {
+        "exploit_db_id": &lt;EXPLOIT_DB_ID_113>,
         "description": "Heap Overflow (PoC)",
         "platform": "windows",
         "port": 0,
