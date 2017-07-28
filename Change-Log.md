@@ -2,7 +2,8 @@
 
 The following features are already implemented and included in the 0.6.0 release.
 * Modified the data model for improving the details about each CVE/BID/Exploit 
-* Added support for SSL/TLS and basic authentication for MongoDB client
+* SSL/TLS and basic authentication supported for MongoDB client
+* Added [Bandit](https://wiki.openstack.org/wiki/Security/Projects/Bandit) to the Makefile as source code security analyzer of Dagda project
 * Bug fixing
 
 ## 0.5.0 (Released)
