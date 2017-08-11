@@ -1,7 +1,8 @@
 ## 0.6.0 (Work in progress)
 
 The following features are already implemented and included in the 0.6.0 release.
-* Modified the data model for improving the details about each CVE/BID/Exploit 
+* Modified the data model for improving the details about each CVE/BID/Exploit
+* Product vulnerabilities within Dagda static analysis can be tagged as false positives 
 * SSL/TLS and basic authentication supported for MongoDB client
 * Added [Bandit](https://wiki.openstack.org/wiki/Security/Projects/Bandit) to the Makefile as source code security analyzer of **Dagda** project
 * Bug fixing
