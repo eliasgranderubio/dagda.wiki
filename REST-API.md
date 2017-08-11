@@ -305,12 +305,14 @@ name, included all static analysis and all runtime monitoring.</td>
                   "product": "sed",
                   "version": "4.2.2",
                   "is_vulnerable": false,
+                  "is_false_positive": false,
                   "vulnerabilities": []
                },
                {
                   "product": "grep",
                   "version": "2.20",
                   "is_vulnerable": true,
+                  "is_false_positive": false,
                   "vulnerabilities": [
                      {
                         "CVE-2015-1345": {
@@ -341,9 +343,10 @@ name, included all static analysis and all runtime monitoring.</td>
                   ]
                },
                {
-                  "is_vulnerable": true,
                   "product": "lua",
                   "version": "5.1.4",
+                  "is_vulnerable": true,
+                  "is_false_positive": false,
                   "vulnerabilities": [
                      {
                         "CVE-2014-5461": {
@@ -385,9 +388,10 @@ name, included all static analysis and all runtime monitoring.</td>
                },
                [...]
                , {
-                  "is_vulnerable": false,
                   "product": "sqlite",
                   "version": "3.7.17",
+                  "is_vulnerable": false,
+                  "is_false_positive": false,
                   "vulnerabilities": []
                }
             ]
@@ -399,6 +403,8 @@ name, included all static analysis and all runtime monitoring.</td>
                    {
                       "product": "xalan-java",
                       "version": "2.5.2",
+                      "is_vulnerable": true,
+                      "is_false_positive": false,
                       "vulnerabilities": [
                          {
                             "CVE-2014-0107": {
@@ -449,6 +455,8 @@ name, included all static analysis and all runtime monitoring.</td>
                       {
                          "product": "lxml",
                          "version": "1.0.1",
+                         "is_vulnerable": true,
+                         "is_false_positive": false,
                          "vulnerabilities": [
                             {
                                "CVE-2014-3146": {
