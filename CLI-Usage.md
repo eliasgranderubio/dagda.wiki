@@ -87,7 +87,8 @@ If you want review the expected output for each command, see the [*docker servic
 When you use **Dagda** for performing static analysis in docker images/containers in a CI environment or for monitoring running containers to detect anomalous activity, maybe you want to compare the reports performed in different times of a concrete docker image. That is way, the docker analysis history is supported by **Dagda**. Below, the `dagda.py history` usage message is shown:
 
 ```
-usage: dagda.py history [-h] [IMAGE_NAME] [--id REPORT_ID]
+usage: dagda.py history [-h] [IMAGE_NAME] [--fp PRODUCT_NAME[:PRODUCT_VERSION]]
+                  [--id REPORT_ID]
 
 Your personal docker security analyzer history.
 
@@ -99,6 +100,11 @@ Positional Arguments:
 Optional Arguments:
   -h, --help            show this help message and exit
   --id REPORT_ID        the report with this id will be shown
+  
+  --fp PRODUCT_NAME[:PRODUCT_VERSION]
+                        tags the product vulnerability as false positive. Both,
+                        "<PRODUCT_NAME>" and "<PRODUCT_NAME>:<PRODUCT_VERSION>" are 
+                        accepted
 ```
 
 For example, if you want review the full history of a concrete docker analysis, included all static analysis and all runtime monitoring, you must type:
