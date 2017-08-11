@@ -12,6 +12,7 @@ At the moment, the REST API has the next services shown below:
 * **[*history* service](#history-service)**
    * [history](#history)
    * [history/&lt;path:image_name>](#historypathimage_name)
+   * [history/&lt;path:image_name>/fp/&lt;string:product>(/&lt;string:version>)](#historypathimage_namefpstringproductstringversion)
 * **[*monitor* service](#monitor-service)**
    * [monitor/containers/&lt;string:container_id>/start](#monitorcontainersstringcontainer_idstart)
    * [monitor/containers/&lt;string:container_id>/stop](#monitorcontainersstringcontainer_idstop)
@@ -497,6 +498,9 @@ name, included all static analysis and all runtime monitoring.</td>
     </td>
   </tr>
 </table>
+
+#### history/&lt;path:image_name>/fp/&lt;string:product>(/&lt;string:version>)
+TO-DO
 
 ### *monitor* service
 #### monitor/containers/&lt;string:container_id>/start
