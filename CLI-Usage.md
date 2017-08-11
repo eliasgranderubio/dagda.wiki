@@ -123,12 +123,14 @@ On the other hand, if you have the `58667994ed253915723c50e7` analysis id for th
                         "product": "sed",
                         "version": "4.2.2",
                         "is_vulnerable": false,
+                        "is_false_positive": false,
                         "vulnerabilities": []
                     },
                     {
                         "product": "grep",
                         "version": "2.20",
                         "is_vulnerable": true,
+                        "is_false_positive": false,
                         "vulnerabilities": [
                             {
                                 "CVE-2015-1345": {
@@ -159,9 +161,10 @@ On the other hand, if you have the `58667994ed253915723c50e7` analysis id for th
                         ]
                     },
                     {
-                        "is_vulnerable": true,
                         "product": "lua",
                         "version": "5.1.4",
+                        "is_vulnerable": true,
+                        "is_false_positive": false,
                         "vulnerabilities": [
                             {
                                 "CVE-2014-5461": {
@@ -203,9 +206,10 @@ On the other hand, if you have the `58667994ed253915723c50e7` analysis id for th
                     },
                     [...]
                     , {
-                        "is_vulnerable": false,
                         "product": "sqlite",
                         "version": "3.7.17",
+                        "is_vulnerable": false,
+                        "is_false_positive": false,
                         "vulnerabilities": []
                     }
                 ]
@@ -217,6 +221,8 @@ On the other hand, if you have the `58667994ed253915723c50e7` analysis id for th
                         {
                             "product": "xalan-java",
                             "version": "2.5.2",
+                            "is_vulnerable": true,
+                            "is_false_positive": false,
                             "vulnerabilities": [
                                 {
                                     "CVE-2014-0107": {
@@ -261,6 +267,8 @@ On the other hand, if you have the `58667994ed253915723c50e7` analysis id for th
                         {
                             "product": "jboss_wildfly_application_server",
                             "version": "-",
+                            "is_vulnerable": true,
+                            "is_false_positive": false,
                             "vulnerabilities": [
                                 {
                                     "CVE-2014-0018": {
@@ -294,6 +302,8 @@ On the other hand, if you have the `58667994ed253915723c50e7` analysis id for th
                         , {
                             "product": "jboss_weld",
                             "version": "3.0.0",
+                            "is_vulnerable": true,
+                            "is_false_positive": false,
                             "vulnerabilities": [
                                 {
                                     "CVE-2014-8122": {
@@ -331,6 +341,8 @@ On the other hand, if you have the `58667994ed253915723c50e7` analysis id for th
                         {
                             "product": "lxml",
                             "version": "1.0.1",
+                            "is_vulnerable": true,
+                            "is_false_positive": false,
                             "vulnerabilities": [
                                 {
                                     "CVE-2014-3146": {
