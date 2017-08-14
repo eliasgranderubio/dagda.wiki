@@ -523,6 +523,29 @@ name, included all static analysis and all runtime monitoring.</td>
   </tr>
 </table>
 
+<table style="width:100%"> 
+  <tr>
+    <td align="right">DESCRIPTION</td>
+    <td>Checks if a product vulnerability is a false positive for the given docker image name.</td>
+  </tr>
+  <tr>
+    <td align="right">METHOD</td>
+    <td>GET</td>
+  </tr>
+  <tr>
+    <td align="right">URL</td>
+    <td>history/&lt;path:image_name>/fp/&lt;string:product>(/&lt;string:version>)</td>
+  </tr>
+  <tr>
+    <td align="right">PARAMETERS</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td align="right" valign="top">RETURNS</td>
+    <td>HTTP/1.1 204 No Content</td>
+  </tr>
+</table>
+
 ### *monitor* service
 #### monitor/containers/&lt;string:container_id>/start
 <table style="width:100%"> 
