@@ -246,6 +246,7 @@ running docker container.</td>
 </table>
 
 #### history/&lt;path:image_name>
+##### GET HTTP Method
 <table style="width:100%"> 
   <tr>
     <td align="right">DESCRIPTION</td>
