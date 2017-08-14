@@ -88,7 +88,7 @@ When you use **Dagda** for performing static analysis in docker images/container
 
 ```
 usage: dagda.py history [-h] [IMAGE_NAME] [--fp PRODUCT_NAME[:PRODUCT_VERSION]]
-                  [--id REPORT_ID]
+                  [--is_fp PRODUCT_NAME[:PRODUCT_VERSION]] [--id REPORT_ID]
 
 Your personal docker security analyzer history.
 
@@ -105,6 +105,11 @@ Optional Arguments:
                         tags the product vulnerability as false positive. Both,
                         "<PRODUCT_NAME>" and "<PRODUCT_NAME>:<PRODUCT_VERSION>" are 
                         accepted
+
+  --is_fp PRODUCT_NAME[:PRODUCT_VERSION]
+                        checks if the product vulnerability is a false positive. Both,
+                        "<PRODUCT_NAME>" and "<PRODUCT_NAME>:<PRODUCT_VERSION>" are 
+                        accepted    
 ```
 
 For example, if you want review the full history of a concrete docker analysis, included all static analysis and all runtime monitoring, you must type:
@@ -414,6 +419,7 @@ Finally, if you want retrieve a resume of the full history including static and 
         "status": "Monitoring"
     }]
 ```
+See the [History REST API documentation](https://github.com/eliasgranderubio/dagda/wiki/REST-API#history-service) for knowing more funcionalities about this sub-command.
 
 ### *monitor* sub-command
 Another of the main **Dagda** targets is perform the monitoring of running docker containers for detecting anomalous activities. Below, the `dagda.py monitor` usage message is shown:
