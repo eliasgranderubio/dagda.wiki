@@ -36,6 +36,7 @@ All API routes are prefixed with `/v1/`.
 
 The following HTTP status codes are used throughout the API.
 * `200` - Success with data.
+* `201` - Success, the request has been fulfilled and has resulted in one or more new resources being created.
 * `202` - Success, the request has been accepted for processing, but the processing has not been completed.
 * `204` - Success, no data returned.
 * `400` - Invalid request, missing or invalid data.
