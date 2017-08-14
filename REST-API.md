@@ -12,9 +12,10 @@ At the moment, the REST API has the next services shown below:
 * **[*history* service](#history-service)**
    * [history](#history)
    * [history/&lt;path:image_name>](#historypathimage_name)
+      * [GET HTTP Method](https://github.com/eliasgranderubio/dagda/wiki/REST-API#get-http-method)
    * [history/&lt;path:image_name>/fp/&lt;string:product>(/&lt;string:version>)](#historypathimage_namefpstringproductstringversion)
       * [PATCH HTTP Method](https://github.com/eliasgranderubio/dagda/wiki/REST-API#patch-http-method)
-      * [GET HTTP Method](https://github.com/eliasgranderubio/dagda/wiki/REST-API#get-http-method)
+      * [GET HTTP Method](https://github.com/eliasgranderubio/dagda/wiki/REST-API#get-http-method-1)
 * **[*monitor* service](#monitor-service)**
    * [monitor/containers/&lt;string:container_id>/start](#monitorcontainersstringcontainer_idstart)
    * [monitor/containers/&lt;string:container_id>/stop](#monitorcontainersstringcontainer_idstop)
