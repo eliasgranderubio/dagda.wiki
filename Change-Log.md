@@ -1,7 +1,7 @@
 ## 0.6.0 (Work in progress)
 
 The following features are already implemented and included in the 0.6.0 release.
-* Created a **Dagda** agent for performing static analysis in a remote way
+* Created a [**Dagda** agent](https://github.com/eliasgranderubio/dagda/wiki/CLI-Usage#agent-sub-command) for performing static analysis in a remote way
 * Modified the data model for improving the details about each CVE/BID/Exploit
 * Product vulnerabilities within Dagda static analysis can be tagged as false positives 
 * SSL/TLS and basic authentication supported for MongoDB client
