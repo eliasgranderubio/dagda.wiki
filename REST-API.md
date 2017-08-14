@@ -12,6 +12,7 @@ At the moment, the REST API has the next services shown below:
 * **[*history* service](#history-service)**
    * [history](#history)
    * [history/&lt;path:image_name>](#historypathimage_name)
+      * [POST HTTP Method](https://github.com/eliasgranderubio/dagda/wiki/REST-API#post-http-method)
       * [GET HTTP Method](https://github.com/eliasgranderubio/dagda/wiki/REST-API#get-http-method)
    * [history/&lt;path:image_name>/fp/&lt;string:product>(/&lt;string:version>)](#historypathimage_namefpstringproductstringversion)
       * [PATCH HTTP Method](https://github.com/eliasgranderubio/dagda/wiki/REST-API#patch-http-method)
@@ -247,6 +248,151 @@ running docker container.</td>
 </table>
 
 #### history/&lt;path:image_name>
+##### POST HTTP Method
+<table style="width:100%"> 
+  <tr>
+    <td align="right">DESCRIPTION</td>
+    <td>Adds a new image analysis to the image history.</td>
+  </tr>
+  <tr>
+    <td align="right">METHOD</td>
+    <td>POST</td>
+  </tr>
+  <tr>
+    <td align="right">URL</td>
+    <td>history/&lt;path:image_name></td>
+  </tr>
+  <tr>
+    <td align="right">PARAMETERS</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td align="right">PAYLOAD</td>
+    <td><pre>
+{
+   "id": "58667994ed253915723c50e7",
+   "image_name": "jboss/wildfly",
+   "status": "Completed",
+   "timestamp": "2016-12-14 13:17:12.802486",
+   "static_analysis": {
+      "os_packages": {
+         "total_os_packages": 182,
+         "vuln_os_packages": 41,
+         "ok_os_packages": 141,
+         "os_packages_details": [
+            {
+               "product": "sed",
+               "version": "4.2.2",
+               "is_vulnerable": false,
+               "is_false_positive": false,
+               "vulnerabilities": []
+            },
+            {
+               "product": "grep",
+               "version": "2.20",
+               "is_vulnerable": true,
+               "is_false_positive": false,
+               "vulnerabilities": [
+                  {
+                     "CVE-2015-1345": {
+                        "cveid": "CVE-2015-1345",
+                        "cvss_access_complexity": "Low",
+                        "cvss_access_vector": "Local access",
+                        "cvss_authentication": "None required",
+                        "cvss_availability_impact": "Partial",
+                        "cvss_base": 2.1,
+                        "cvss_confidentiality_impact": "None",
+                        "cvss_exploit": 3.9,
+                        "cvss_impact": 2.9,
+                        "cvss_integrity_impact": "None",
+                        "cvss_vector": [
+                           "AV:L",
+                           "AC:L",
+                           "Au:N",
+                           "C:N",
+                           "I:N",
+                           "A:P"
+                        ],
+                        "cweid": "CWE-119",
+                        "mod_date": "23-12-2016",
+                        "pub_date": "12-02-2015",
+                        "summary": "The bmexec_trans function in kwset.c in grep 2.19 through 2.21 allows local users to cause a denial of service (out-of-bounds heap read and crash) via crafted input when using the -F option."
+                     }
+                  }
+               ]
+            },
+            [...]
+            , {
+               "product": "sqlite",
+               "version": "3.7.17",
+               "is_vulnerable": false,
+               "is_false_positive": false,
+               "vulnerabilities": []
+            }
+         ]
+      },
+      "prog_lang_dependencies": {
+         "vuln_dependencies": 1,
+         "dependencies_details": {
+             "java": [],
+             "js": [],
+             "nodejs": [],
+             "php": [],
+             "python": [
+                  {
+                     "product": "lxml",
+                     "version": "1.0.1",
+                     "is_vulnerable": true,
+                     "is_false_positive": false,
+                     "vulnerabilities": [
+                       {
+                          "CVE-2014-3146": {
+                              "cveid": "CVE-2014-3146",
+                              "cvss_access_complexity": "Medium",
+                              "cvss_access_vector": "Network",
+                              "cvss_authentication": "None required",
+                              "cvss_availability_impact": "None",
+                              "cvss_base": 4.3,
+                              "cvss_confidentiality_impact": "None",
+                              "cvss_exploit": 8.6,
+                              "cvss_impact": 2.9,
+                              "cvss_integrity_impact": "Partial",
+                              "cvss_vector": [
+                                 "AV:N",
+                                 "AC:M",
+                                 "Au:N",
+                                 "C:N",
+                                 "I:P",
+                                 "A:N"
+                               ],
+                               "cweid": "CWE-0",
+                               "mod_date": "14-04-2015",
+                               "pub_date": "14-05-2014",
+                               "summary": "Incomplete blacklist vulnerability in the lxml.html.clean module in lxml before 3.3.5 allows remote attackers to conduct cross-site scripting (XSS) attacks via control characters in the link scheme to the clean_html function."
+                           }
+                        }
+                     ]
+                  }
+             ],
+             "ruby": []
+          }
+       }
+    }
+ }    
+    </pre></td>
+  </tr>
+  <tr>
+    <td align="right" valign="top">RETURNS</td>
+    <td>HTTP/1.1 201 Created<pre>
+{
+    "id": "5991826ced253921ebf54ed7",
+    "image_name": "&lt;IMAGE_NAME>"
+}
+</pre>
+    </td>
+  </tr>
+</table>
+
 ##### GET HTTP Method
 <table style="width:100%"> 
   <tr>
