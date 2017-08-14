@@ -3,6 +3,8 @@
 usage: usage: dagda.py [--version] [--help] <command> [args]
 
 Dagda Commands:
+  agent                 run a remote agent for performing the analysis of known 
+                        vulnerabilities in docker images/containers
   check                 perform the analysis of known vulnerabilities in
                         docker images/containers
   docker                list all docker images/containers
@@ -26,12 +28,36 @@ First, you must start the **Dagda** server, and then, before the **Dagda** CLI u
 
 In the next subsections, the dagda sub-commands will be described in depth.
    
+   * [*agent*](#agent-sub-command)
    * [*check*](#check-sub-command)
    * [*docker*](#docker-sub-command)
    * [*history*](#history-sub-command)
    * [*monitor*](#monitor-sub-command)
    * [*start*](#start-sub-command)
    * [*vuln*](#vuln-sub-command)
+
+### *agent* sub-command
+
+Thanks to this sub-command, **Dagda** can perform static analysis of known vulnerabilities in a remote way, such as the [*check*](#check-sub-command) sub-command does in local way. Below, the `dagda.py agent` usage message is shown:
+
+```
+usage: dagda.py agent [-h] DAGDA_HOST:DAGDA_PORT [-i DOCKER_IMAGE]
+                  [-c CONTAINER_ID]
+
+Your remote agent for analyzing docker images/containers.
+
+Positional Arguments:
+  DAGDA_HOST:DAGDA_PORT 
+                        hostname and port where the Dagda server is listening. Only
+                        "<DAGDA_HOST>:<DAGDA_PORT>" is accepted
+
+Optional Arguments:
+  -h, --help            show this help message and exit
+  -i DOCKER_IMAGE, --docker_image DOCKER_IMAGE
+                        the input docker image name
+  -c CONTAINER_ID, --container_id CONTAINER_ID
+                        the input docker container id
+```
 
 ### *check* sub-command
 
