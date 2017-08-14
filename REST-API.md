@@ -500,6 +500,7 @@ name, included all static analysis and all runtime monitoring.</td>
 </table>
 
 #### history/&lt;path:image_name>/fp/&lt;string:product>(/&lt;string:version>)
+##### PATCH HTTP method
 <table style="width:100%"> 
   <tr>
     <td align="right">DESCRIPTION</td>
@@ -523,6 +524,7 @@ name, included all static analysis and all runtime monitoring.</td>
   </tr>
 </table>
 
+##### GET HTTP method
 <table style="width:100%"> 
   <tr>
     <td align="right">DESCRIPTION</td>
