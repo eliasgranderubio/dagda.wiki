@@ -270,10 +270,9 @@ running docker container.</td>
     <td align="right">PAYLOAD</td>
     <td><pre>
 {
-   "id": "58667994ed253915723c50e7",
    "image_name": "jboss/wildfly",
    "status": "Completed",
-   "timestamp": "2016-12-14 13:17:12.802486",
+   "timestamp":  1494609523.342605,
    "static_analysis": {
       "os_packages": {
          "total_os_packages": 182,
