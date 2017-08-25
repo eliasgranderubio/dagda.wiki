@@ -1,4 +1,9 @@
-## 0.6.0 (Work in progress)
+## 0.7.0 (Work in progress)
+
+The following features are already implemented and included in the 0.7.0 release.
+* ...
+
+## 0.6.0 (Released)
 
 The following features are already implemented and included in the 0.6.0 release.
 * Created a [**Dagda** agent](https://github.com/eliasgranderubio/dagda/wiki/CLI-Usage#agent-sub-command) for performing static analysis in a remote way
