@@ -1,7 +1,7 @@
 ## 0.7.0 (Work in progress)
 
 The following features are already implemented and included in the 0.7.0 release.
-* Added [ClamAV](https://www.clamav.net/) as antivirus engine for detecting trojans, viruses, malware & other malicious threats: [geekduck/clamav](https://hub.docker.com/r/geekduck/clamav/)
+* Added [ClamAV](https://www.clamav.net/) as antivirus engine for detecting trojans, viruses, malware & other malicious threats thanks to ClamAV docker image: [geekduck/clamav](https://hub.docker.com/r/geekduck/clamav/)
 
 ## 0.6.0 (Released)
 
