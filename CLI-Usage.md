@@ -151,6 +151,16 @@ On the other hand, if you have the `58667994ed253915723c50e7` analysis id for th
         "status": "Completed",
         "timestamp": "2016-12-14 13:17:12.802486",
         "static_analysis": {
+            "malware_binaries": [
+                {
+                    "file": "/tmp/test/removal-tool.exe",
+                    "malware": "Worm.Sober"
+                },
+                {
+                    "file": "/tmp/test/error.hta",
+                    "malware": "VBS.Inor.D"
+                }
+            ],
             "os_packages": {
                 "total_os_packages": 182,
                 "vuln_os_packages": 41,
