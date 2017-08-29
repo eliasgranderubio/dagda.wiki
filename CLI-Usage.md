@@ -1,12 +1,14 @@
-**Dagda** has a single CLI that allows to perform several sub-commands. Each sub-command has a single target, such as perform the static analysis of known vulnerabilities in docker images/containers, perform monitoring over running containers for detecting anomalous activities, retrieve the analysis history of a concrete docker image/container or perform queries over the CVEs, BIDs & Exploits database which **Dagda** needs for working. Below, the `dagda.py` usage message is shown:
+**Dagda** has a single CLI that allows to perform several sub-commands. Each sub-command has a single target, such as perform the static analysis of known vulnerabilities, trojans, viruses, malware & other malicious threats in docker images/containers, perform monitoring over running containers for detecting anomalous activities, retrieve the analysis history of a concrete docker image/container or perform queries over the CVEs, BIDs & Exploits database which **Dagda** needs for working. Below, the `dagda.py` usage message is shown:
 ```
 usage: usage: dagda.py [--version] [--help] <command> [args]
 
 Dagda Commands:
   agent                 run a remote agent for performing the analysis of known 
-                        vulnerabilities in docker images/containers
-  check                 perform the analysis of known vulnerabilities in
-                        docker images/containers
+                        vulnerabilities, trojans, viruses, malware & other 
+                        malicious threats in docker images/containers
+  check                 perform the analysis of known vulnerabilities, trojans, 
+                        viruses, malware & other malicious threats in docker 
+                        images/containers
   docker                list all docker images/containers
   history               retrieve the analysis history for the docker images
   monitor               perform the monitoring of anomalous activities in
@@ -38,7 +40,7 @@ In the next subsections, the dagda sub-commands will be described in depth.
 
 ### *agent* sub-command
 
-Thanks to this sub-command, **Dagda** can perform static analysis of known vulnerabilities in a remote way, such as the [*check*](#check-sub-command) sub-command does in local way. Below, the `dagda.py agent` usage message is shown:
+Thanks to this sub-command, **Dagda** can perform static analysis of known vulnerabilities, trojans, viruses, malware & other malicious threats in a remote way, such as the [*check*](#check-sub-command) sub-command does in local way. Below, the `dagda.py agent` usage message is shown:
 
 ```
 usage: dagda.py agent [-h] DAGDA_HOST:DAGDA_PORT [-i DOCKER_IMAGE]
@@ -61,7 +63,7 @@ Optional Arguments:
 
 ### *check* sub-command
 
-One of the main **Dagda** targets is perform the static analysis of known vulnerabilities in docker images/containers. That is way, **Dagda** supports both, docker images which can be in the local machine o in a remote docker registries and docker running containers. Below, the `dagda.py check` usage message is shown:
+One of the main **Dagda** targets is perform the static analysis of known vulnerabilities, trojans, viruses, malware & other malicious threats in docker images/containers. That is way, **Dagda** supports both, docker images which can be in the local machine o in a remote docker registries and docker running containers. Below, the `dagda.py check` usage message is shown:
 
 ```
 usage: dagda.py check [-h] [-i DOCKER_IMAGE] [-c CONTAINER_ID]
