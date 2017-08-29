@@ -55,8 +55,9 @@ The following HTTP status codes are used throughout the API.
 <table style="width:100%"> 
   <tr>
     <td align="right">DESCRIPTION</td>
-    <td>Performs a static analysis of known vulnerabilities over a <br/>
-a docker image.</td>
+    <td>Performs a static analysis of known vulnerabilities, trojans,<br/>
+viruses, malware & other malicious threats over a docker<br/>
+image.</td>
   </tr>
   <tr>
     <td align="right">METHOD</td>
@@ -85,8 +86,9 @@ a docker image.</td>
 <table style="width:100%"> 
   <tr>
     <td align="right">DESCRIPTION</td>
-    <td>Performs a static analysis of known vulnerabilities over a <br/>
-running docker container.</td>
+    <td>Performs a static analysis of known vulnerabilities, trojans,<br/>
+viruses, malware & other malicious threats over a running<br/>
+docker container.</td>
   </tr>
   <tr>
     <td align="right">METHOD</td>
