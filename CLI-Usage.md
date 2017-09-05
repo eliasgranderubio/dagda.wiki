@@ -1,6 +1,6 @@
 **Dagda** has a single CLI that allows to perform several sub-commands. Each sub-command has a single target, such as perform the static analysis of known vulnerabilities, trojans, viruses, malware & other malicious threats in docker images/containers, perform monitoring over running containers for detecting anomalous activities, retrieve the analysis history of a concrete docker image/container or perform queries over the CVEs, BIDs & Exploits database which **Dagda** needs for working. Below, the `dagda.py` usage message is shown:
 ```
-usage: usage: dagda.py [--version] [--help] <command> [args]
+usage: dagda.py [--version] [--help] <command> [args]
 
 Dagda Commands:
   agent                 run a remote agent for performing the analysis of known 
