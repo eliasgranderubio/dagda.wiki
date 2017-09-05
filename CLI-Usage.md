@@ -96,7 +96,7 @@ The analysis can take several minutes for finishing, so be patient. If you want 
 
 **Dagda** has a simple docker sub-command for listing all docker images/containers. Below, the `dagda.py docker` usage message is shown:
 ```
-usage: usage: dagda.py docker [-h] <command>
+usage: dagda.py docker [-h] <command>
 
 Your personal docker API.
 
