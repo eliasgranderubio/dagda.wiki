@@ -2,6 +2,7 @@
 
 The following features are already implemented and included in the 0.7.0 release.
 * Added [ClamAV](https://www.clamav.net/) as antivirus engine for detecting trojans, viruses, malware & other malicious threats thanks to ClamAV docker image: [geekduck/clamav](https://hub.docker.com/r/geekduck/clamav/)
+* Created a Continuous Delivery flow with Travis CI for publishing the **Dagda** docker image: [3grander/dagda](https://hub.docker.com/r/3grander/dagda/) 
 
 ## 0.6.0 (Released)
 
