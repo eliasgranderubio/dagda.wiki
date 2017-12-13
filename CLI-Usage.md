@@ -844,7 +844,7 @@ The expected output for the previous query is shown below:
 
 #### Database contents
 
-When you perform the `dagda.py vuln --init` command for populating the database, a MongoDB database called `vuln_database` is created. In this database there are 6 collections:
+When you perform the `dagda.py vuln --init` command for populating the database, a MongoDB database called `vuln_database` is created. In this database there are 10 collections:
 
 * cve (Common Vulnerabilities and Exposure items) - source NVD NIST
    * cve_info (Extends the information about CVE items)
@@ -852,3 +852,7 @@ When you perform the `dagda.py vuln --init` command for populating the database,
    * bid_info (Extends the information about BugTraqs Ids items)
 * exploit_db (Offensive Security - Exploit Database) - source [Offensive Security](https://github.com/offensive-security/exploit-database)
    * exploit_db_info (Extends the information about exploits)
+* rhba (Red Hat Bug Advisory) - source [OVAL definitions for Red Hat Enterprise Linux 3 and above](https://www.redhat.com/security/data/oval/)
+   * rhba_info (Extends the information about RHBAs)
+* rhsa (Red Hat Security Advisory) - source [OVAL definitions for Red Hat Enterprise Linux 3 and above](https://www.redhat.com/security/data/oval/)
+   * rhsa_info (Extends the information about RHSAs)
