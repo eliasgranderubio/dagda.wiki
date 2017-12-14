@@ -29,6 +29,10 @@ At the moment, the REST API has the next services shown below:
    * [vuln/cve/&lt;string:cve_id>/details](#vulncvestringcve_iddetails)
    * [vuln/exploit/&lt;int:exploit_id>](#vulnexploitintexploit_id)
    * [vuln/exploit/&lt;int:exploit_id>/details](#vulnexploitintexploit_iddetails)
+   * [vuln/rhba/&lt;string:rhba_id>](#vulnrhbastringrhba_id)
+   * [vuln/rhba/&lt;string:rhba_id>/details](#vulnrhbastringrhba_iddetails)
+   * [vuln/rhsa/&lt;string:rhsa_id>](#vulnrhsastringrhsa_id)
+   * [vuln/rhsa/&lt;string:rhsa_id>/details](#vulnrhsastringrhsa_iddetails)
    * [vuln/products/&lt;string:product>(/&lt;string:version>)](#vulnproductsstringproductstringversion)
 
 ## Version Prefix
@@ -1092,6 +1096,153 @@ anomalous activities.</td>
         "type": "dos"
     }
 ]</pre>
+    </td>
+  </tr>
+</table>
+
+#### vuln/rhba/&lt;string:rhba_id>
+<table style="width:100%"> 
+  <tr>
+    <td align="right">DESCRIPTION</td>
+    <td>Gets the vulnerable products by RHBA.</td>
+  </tr>
+  <tr>
+    <td align="right">METHOD</td>
+    <td>GET</td>
+  </tr>
+  <tr>
+    <td align="right">URL</td>
+    <td>vuln/rhba/&lt;string:rhba_id></td>
+  </tr>
+  <tr>
+    <td align="right">PARAMETERS</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td align="right" valign="top">RETURNS</td>
+    <td>HTTP/1.1 200 OK<pre>
+[
+    { 
+    	"vendor" : "&lt;PRODUCT_VENDOR>",
+    	"product": "&lt;PRODUCT_NAME>", 
+        "version": "&lt;PRODUCT_VERSION>"
+    },
+    { 
+    	"vendor" : "&lt;PRODUCT_VENDOR>",
+    	"product": "&lt;PRODUCT_NAME>", 
+        "version": "&lt;PRODUCT_VERSION>"
+    }
+]</pre>
+    </td>
+  </tr>
+</table>
+
+#### vuln/rhba/&lt;string:rhba_id>/details
+<table style="width:100%"> 
+  <tr>
+    <td align="right">DESCRIPTION</td>
+    <td>Gets the RHBA (Red Hat Bug Advisory) details.</td>
+  </tr>
+  <tr>
+    <td align="right">METHOD</td>
+    <td>GET</td>
+  </tr>
+  <tr>
+    <td align="right">URL</td>
+    <td>vuln/rhba/&lt;string:rhba_id>/details</td>
+  </tr>
+  <tr>
+    <td align="right">PARAMETERS</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td align="right" valign="top">RETURNS</td>
+    <td>HTTP/1.1 200 OK<pre>
+[
+    {
+    	"rhba_id": "RHBA-2014:1206",
+        "title": "RHBA-2014:1206: virt-who bug fix and enhancement update (None)",
+        "severity": "None",
+        "cve": [
+            "CVE-2014-0189"
+        ],
+        "description": "The virt-who package provides an agent that collects information about virtual\nguests present in the system and reports them to the subscription manager.\n\nThe virt-who package has been upgraded to upstream version 0.9, which provides a\nnumber of bug fixes and enhancements over the previous version. \nNotably, the permissions for the configuration file has been changed from\nworld-readable to root-only readable. This change is only for new installations\nof virt-who; existing installations should be fixed manually by setting the\npermission of the /etc/sysconfig/virt-who file to 600. (BZ#861552)\n\nThis update also fixes the following bugs:\n\n* Prior to this update, the configuration file for virt-who contained incorrect\npermissions and was world-readable, although this file can contain passwords. As\na consequence, any user could read the passwords from the configuration file. To\nfix this bug, the permissions have been changed to be root-readable only, and\nnon-root users can no longer read passwords from the virt-who configuration\nfile. (BZ#1088756) \n\n* Previously, the virt-who utility did not report the state of virtual guests to\nthe Subscription Asset Manager (SAM) server. To fix this bug, the info() method\nfrom libvirt has been used, and the state of a virtual machine is now reported\nto the SAM server. (BZ#1124732)\n\nIn addition, this update adds the following enhancements:\n\n* With this update, support for Red Hat Enterprise Virtualization Manager\nvirtualization back end has been added to virt-who. Now, the user can use\nvirt-who on Red Hat Enterprise Linux 5.11.0 to gather host/guest associations\nfrom Red Hat Enterprise Virtualization Manager. (BZ#1009401)\n\n* Although virt-who worked properly with VMware ESX software, the support for\nVMware ESXi software was not functional due to differences between ESX and ESXi.\nWith this update, support for ESXi as virtualization back end has been provided\nfor virt-who, which can now use both ESX and ESXi as virtualization back ends.\n(BZ#1078858)\n\nUsers of virt-who are advised to upgrade to these updated packages, which fix\nthese bugs and add these enhancements."
+    }
+]</pre>
+    </td>
+  </tr>
+</table>
+
+#### vuln/rhsa/&lt;string:rhsa_id>
+<table style="width:100%"> 
+  <tr>
+    <td align="right">DESCRIPTION</td>
+    <td>Gets the vulnerable products by RHSA.</td>
+  </tr>
+  <tr>
+    <td align="right">METHOD</td>
+    <td>GET</td>
+  </tr>
+  <tr>
+    <td align="right">URL</td>
+    <td>vuln/rhsa/&lt;string:rhsa_id></td>
+  </tr>
+  <tr>
+    <td align="right">PARAMETERS</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td align="right" valign="top">RETURNS</td>
+    <td>HTTP/1.1 200 OK<pre>
+[
+    { 
+    	"vendor" : "&lt;PRODUCT_VENDOR>",
+    	"product": "&lt;PRODUCT_NAME>", 
+        "version": "&lt;PRODUCT_VERSION>"
+    },
+    { 
+    	"vendor" : "&lt;PRODUCT_VENDOR>",
+    	"product": "&lt;PRODUCT_NAME>", 
+        "version": "&lt;PRODUCT_VERSION>"
+    }
+]</pre>
+    </td>
+  </tr>
+</table>
+
+#### vuln/rhsa/&lt;string:rhsa_id>/details
+<table style="width:100%"> 
+  <tr>
+    <td align="right">DESCRIPTION</td>
+    <td>Gets the RHSA (Red Hat Security Advisory) details.</td>
+  </tr>
+  <tr>
+    <td align="right">METHOD</td>
+    <td>GET</td>
+  </tr>
+  <tr>
+    <td align="right">URL</td>
+    <td>vuln/rhsa/&lt;string:rhsa_id>/details</td>
+  </tr>
+  <tr>
+    <td align="right">PARAMETERS</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td align="right" valign="top">RETURNS</td>
+    <td>HTTP/1.1 200 OK<pre>
+[
+    {
+    	"rhsa_id": "RHSA-2003:399",  
+        "title": "RHSA-2003:399: rsync security update (Critical)",
+        "severity": "Critical",
+        "cve": [
+            "CVE-2003-0962"
+        ],
+        "description": "rsync is a program for sychronizing files over the network.\n\nA heap overflow bug exists in rsync versions prior to 2.5.7.  On machines\nwhere the rsync server has been enabled, a remote attacker could use this\nflaw to execute arbitrary code as an unprivileged user.  The Common\nVulnerabilities and Exposures project (cve.mitre.org) has assigned the name\nCAN-2003-0962 to this issue.\n\nAll users should upgrade to these erratum packages containing version\n2.5.7 of rsync, which is not vulnerable to this issue.\n\nNOTE: The rsync server is disabled (off) by default in Red Hat Enterprise\nLinux.  To check if the rsync server has been enabled (on), run the\nfollowing command:\n\n/sbin/chkconfig --list rsync\n\nIf the rsync server has been enabled but is not required, it can be\ndisabled by running the following command as root:\n\n/sbin/chkconfig rsync off\n\nRed Hat would like to thank the rsync team for their rapid response and\nquick fix for this issue."
+    }
+]
+</pre>
     </td>
   </tr>
 </table>
