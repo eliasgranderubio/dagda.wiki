@@ -15,7 +15,7 @@ Before **Dagda** usage, you must have installed the next requirements:
   * Defusedxml
 
 The requirements can be installed with pip:
-```
+```bash
     sudo pip3 install -r requirements.txt
 ```
 
@@ -32,7 +32,7 @@ You must have installed MongoDB 2.4 or later for using **Dagda** because in Mong
 If you need instructions for MongoDB installation, see the [How-to install MongoDB Community Edition](https://docs.mongodb.com/manual/administration/install-community/) page.
 
 You can also run MongoDB using docker:
-```
+```bash
     docker pull mongo
     docker run -d -p 27017:27017 mongo
 ```
