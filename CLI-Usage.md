@@ -580,16 +580,17 @@ If you want know the **Dagda** REST API, see the [REST API](https://github.com/e
 
 ### *vuln* sub-command
 
-**Dagda** needs its own CVEs, BIDs & Exploits database for performing queries over it during the docker images/containers analysis and, in this way, be able to generate the report for each analysis. That is way, the `dagda.py vuln --init` command must be executed the first for populating the database.
+**Dagda** needs its own CVEs, BIDs, RHBAs, RHSAs & Exploits database for performing queries over it during the docker images/containers analysis and, in this way, be able to generate the report for each analysis. That is way, the `dagda.py vuln --init` command must be executed the first for populating the database.
 
 On the other hand, you can perform queries over the database in the same way that **Dagda**. Below, the `dagda.py vuln` usage message is shown:
 ```bash
 usage: dagda.py vuln [-h] [--init] [--init_status]
                   [--bid BID] [--bid_info BID] [--cve CVE] [--cve_info CVE] 
-                  [--exploit_db EXPLOIT_DB] [--exploit_db_info EXPLOIT_DB] 
+                  [--exploit_db EXPLOIT_DB] [--exploit_db_info EXPLOIT_DB]
+                  [--rhba RHBA] [--rhba_info RHBA] [--rhsa RHSA] [--rhsa_info RHSA] 
                   [--product PRODUCT] [--product_version PRODUCT_VERSION]
 
-Your personal CVE, BID & ExploitDB database.
+Your personal CVE, BID, RHBA, RHSA & ExploitDB database.
 
 Optional Arguments:
   -h, --help            show this help message and exit
@@ -598,10 +599,12 @@ Optional Arguments:
                         downloaded from the "http://www.securityfocus.com/"
                         pages (See my "bidDB_downloader" project for details
                         [https://github.com/eliasgranderubio/bidDB_downloader]
-                        for details) and all exploits from Offensive Security
+                        for details), all RHSAs (Red Hat Security Advisories) 
+                        and RHBAs (Red Hat Bug Advisories) provided by Red Hat 
+                        publications, and all exploits from Offensive Security
                         Exploit Database. If this argument is present, all
-                        CVEs, BIDs and exploits of your local database will be
-                        updated.
+                        CVEs, BIDs, RHBAs, RHSAs and exploits of your local 
+                        database will be updated.
   --init_status         retrieves the initialization status
   
   --bid BID             all product with this BugTraq Id (BID) vulnerability
@@ -617,15 +620,21 @@ Optional Arguments:
   --exploit_db_info EXPLOIT_DB
                         shows all details about this exploit
                         
-  --product PRODUCT     all CVE/BID vulnerabilities and exploits of this
+  --rhba RHBA           all products with this RHBA vulnerability will be shown
+  --rhba_info RHBA      shows all details about this RHBA vulnerability                        
+
+  --rhsa RHSA           all products with this RHSA vulnerability will be shown
+  --rhsa_info RHSA      shows all details about this RHSA vulnerability 
+                        
+  --product PRODUCT     all CVE/BID/RHBA/RHSA vulnerabilities and exploits of this
                         product will be shown
   --product_version PRODUCT_VERSION
-                        extra filter for product query about its CVE/BID
+                        extra filter for product query about CVE/BID/RHBA/RHSA
                         vulnerabilities and exploits. If this argument is
                         present, the "--product" argument must be present too
 ```
  
-As you can see in the previous usage message, you can perform queries by CVE, BID or Exploit_DB, or by product and product version (Keep in mind that `--product_version` is a optional argument when you query by `--product`). A usage example would be the next one: 
+As you can see in the previous usage message, you can perform queries by CVE, BID, RHBA, RHSA or Exploit_DB, or by product and product version (Keep in mind that `--product_version` is a optional argument when you query by `--product`). A usage example would be the next one: 
 ```bash
     python3 dagda.py vuln --product openldap --product_version 2.2.20
 ```
