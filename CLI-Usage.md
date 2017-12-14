@@ -1,5 +1,5 @@
 **Dagda** has a single CLI that allows to perform several sub-commands. Each sub-command has a single target, such as perform the static analysis of known vulnerabilities, trojans, viruses, malware & other malicious threats in docker images/containers, perform monitoring over running containers for detecting anomalous activities, retrieve the analysis history of a concrete docker image/container or perform queries over the CVEs, BIDs, RHBAs, RHSAs & Exploits database which **Dagda** needs for working. Below, the `dagda.py` usage message is shown:
-```
+```bash
 usage: dagda.py [--version] [--help] <command> [args]
 
 Dagda Commands:
@@ -23,7 +23,7 @@ Optional Arguments:
 ```
 
 First, you must start the **Dagda** server, and then, before the **Dagda** CLI usage, you must set the next environment variables as you need:
-```
+```bash
     export DAGDA_HOST='127.0.0.1'
     export DAGDA_PORT=5000
 ```
@@ -42,7 +42,7 @@ In the next subsections, the dagda sub-commands will be described in depth.
 
 Thanks to this sub-command, **Dagda** can perform static analysis of known vulnerabilities, trojans, viruses, malware & other malicious threats in a remote way, such as the [*check*](#check-sub-command) sub-command does in local way. Below, the `dagda.py agent` usage message is shown:
 
-```
+```bash
 usage: dagda.py agent [-h] DAGDA_HOST:DAGDA_PORT [-i DOCKER_IMAGE]
                   [-c CONTAINER_ID]
 
@@ -65,7 +65,7 @@ Optional Arguments:
 
 One of the main **Dagda** targets is perform the static analysis of known vulnerabilities, trojans, viruses, malware & other malicious threats in docker images/containers. That is way, **Dagda** supports both, docker images which can be in the local machine o in a remote docker registries and docker running containers. Below, the `dagda.py check` usage message is shown:
 
-```
+```bash
 usage: dagda.py check [-h] [-i DOCKER_IMAGE] [-c CONTAINER_ID]
 
 Your personal docker security analyzer.
@@ -79,12 +79,12 @@ Optional Arguments:
 ```
 
 For example, if you want perform an static analysis over a docker image/container, you must type:
-```
+```bash
     python3 dagda.py check -i jboss/wildfly
 ```
 
 The expected output looks like as shown below:
-```
+```json
     {
         "id": "58667994ed253915723c50e7",
         "msg": "Accepted the analysis of <jboss/wildfly>"
@@ -95,7 +95,7 @@ The analysis can take several minutes for finishing, so be patient. If you want 
 ### *docker* sub-command
 
 **Dagda** has a simple docker sub-command for listing all docker images/containers. Below, the `dagda.py docker` usage message is shown:
-```
+```bash
 usage: dagda.py docker [-h] <command>
 
 Your personal docker API.
@@ -114,7 +114,7 @@ If you want review the expected output for each command, see the [*docker servic
 
 When you use **Dagda** for performing static analysis in docker images/containers in a CI environment or for monitoring running containers to detect anomalous activity, maybe you want to compare the reports performed in different times of a concrete docker image. That is way, the docker analysis history is supported by **Dagda**. Below, the `dagda.py history` usage message is shown:
 
-```
+```bash
 usage: dagda.py history [-h] [IMAGE_NAME] [--fp PRODUCT_NAME[:PRODUCT_VERSION]]
                   [--is_fp PRODUCT_NAME[:PRODUCT_VERSION]] [--id REPORT_ID]
 
@@ -141,12 +141,12 @@ Optional Arguments:
 ```
 
 For example, if you want review the full history of a concrete docker analysis, included all static analysis and all runtime monitoring, you must type:
-```
+```bash
     python3 dagda.py history <DOCKER_IMAGE_NAME_HERE>
 ```
 
 On the other hand, if you have the `58667994ed253915723c50e7` analysis id for the `jboss/wildfly` docker image name, when you type `python3 dagda.py history jboss/wildfly --id 58667994ed253915723c50e7`, the expected output looks like as shown below.
-```
+```json
     {
         "id": "58667994ed253915723c50e7",
         "image_name": "jboss/wildfly",
@@ -430,7 +430,7 @@ On the other hand, if you have the `58667994ed253915723c50e7` analysis id for th
 ```
 
 Finally, if you want retrieve a resume of the full history including static and runtime analysis, you must type `python3 dagda.py history` (without any arguments). The expected output looks like as shown below:
-```
+```json
     [{
         "anomalies": 0,
         "image_name": "jboss/wildfly",
@@ -465,7 +465,7 @@ See the [History REST API documentation](https://github.com/eliasgranderubio/dag
 ### *monitor* sub-command
 Another of the main **Dagda** targets is perform the monitoring of running docker containers for detecting anomalous activities. Below, the `dagda.py monitor` usage message is shown:
 
-```
+```bash
 usage: dagda.py monitor [-h] CONTAINER_ID [--start] [--stop]
 
 Your personal docker security monitor.
@@ -482,12 +482,12 @@ Optional Arguments:
 ```
 
 For example, if you want perform the monitoring over a running docker container, you must type:
-```
+```bash
     python3 dagda.py monitor 69dbf26ab368 --start
 ```
 
 The expected output looks like as shown below:
-```
+```json
     {
         "id": "586f7631ed25396a829baaf4",
         "image_name": "jboss/wildfly",
@@ -495,12 +495,12 @@ The expected output looks like as shown below:
     }
 ```
 You can stop the monitoring when you want if you type:
-```
+```bash
     python3 dagda.py monitor 69dbf26ab368 --stop
 ```
 
 The expected output when you stop the monitoring over a running container looks like as shown below:
-```
+```json
   {
       "id": "586f7631ed25396a829baaf4",
       "image_name": "jboss/wildfly",
@@ -535,7 +535,7 @@ If you want review all your reports, see the [*history*](#history-sub-command) c
 ### *start* sub-command
 
 **Dagda** can run in a standalone server mode and allows its use by REST API. Below, the `dagda.py start` usage message is shown:
-```
+```bash
 usage: dagda.py start [-h] [--server_host SERVER_HOST] [--server_port SERVER_PORT]
                   [--mongodb_host MONGODB_HOST] [--mongodb_port MONGODB_PORT]
                   [--mongodb_ssl] [--mongodb_user MONGODB_USER] 
@@ -583,7 +583,7 @@ If you want know the **Dagda** REST API, see the [REST API](https://github.com/e
 **Dagda** needs its own CVEs, BIDs & Exploits database for performing queries over it during the docker images/containers analysis and, in this way, be able to generate the report for each analysis. That is way, the `dagda.py vuln --init` command must be executed the first for populating the database.
 
 On the other hand, you can perform queries over the database in the same way that **Dagda**. Below, the `dagda.py vuln` usage message is shown:
-```
+```bash
 usage: dagda.py vuln [-h] [--init] [--init_status]
                   [--bid BID] [--bid_info BID] [--cve CVE] [--cve_info CVE] 
                   [--exploit_db EXPLOIT_DB] [--exploit_db_info EXPLOIT_DB] 
@@ -626,12 +626,12 @@ Optional Arguments:
 ```
  
 As you can see in the previous usage message, you can perform queries by CVE, BID or Exploit_DB, or by product and product version (Keep in mind that `--product_version` is a optional argument when you query by `--product`). A usage example would be the next one: 
-```
+```bash
     python3 dagda.py vuln --product openldap --product_version 2.2.20
 ```
 
 The expected output for the previous query is shown below:
-```
+```json
     [
         {
             "CVE-2005-4442": {
