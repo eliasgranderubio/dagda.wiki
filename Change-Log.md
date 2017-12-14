@@ -3,6 +3,9 @@
 The following features are already implemented and included in the 0.7.0 release.
 * Added [ClamAV](https://www.clamav.net/) as antivirus engine for detecting trojans, viruses, malware & other malicious threats thanks to ClamAV docker image: [geekduck/clamav](https://hub.docker.com/r/geekduck/clamav/)
 * Created a Continuous Delivery flow with Travis CI for publishing the **Dagda** docker image to Docker Hub: [3grander/dagda](https://hub.docker.com/r/3grander/dagda/) 
+* Added new vulnerabilities to VulnDB - source [OVAL definitions for Red Hat Enterprise Linux 3 and above](https://www.redhat.com/security/data/oval/):
+    * RHBAs (Red Hat Bug Advisories)
+    * RHSAs (Red Hat Security Advisories)
 
 ## 0.6.0 (Released)
 
