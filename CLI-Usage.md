@@ -538,9 +538,9 @@ If you want review all your reports, see the [*history*](#history-sub-command) c
 ```bash
 usage: dagda.py start [-h] [--server_host SERVER_HOST] [--server_port SERVER_PORT]
                   [--mongodb_host MONGODB_HOST] [--mongodb_port MONGODB_PORT]
-                  [--mongodb_ssl] [--mongodb_user MONGODB_USER] 
-                  [--mongodb_pass MONGODB_PASS]
-                  [--falco_rules_file RULES_FILE]
+                  [--mongodb_ssl] 
+                  [--mongodb_user MONGODB_USER] [--mongodb_pass MONGODB_PASS]
+                  [--falco_rules_file RULES_FILE] [--external_falco OUTPUT_FILE]
 
 The Dagda server.
 
@@ -571,9 +571,20 @@ Optional Arguments:
   --mongodb_pass        password for basic authentication with MongoDB. By
                         default, authentication is disabled
 
-  --falco_rules_file    sysdig/falco custom rules file (See 'Falco Rules' wiki
+  --falco_rules_file RULES_FILE    
+                        sysdig/falco custom rules file (See 'Falco Rules' wiki
                         page [https://github.com/draios/falco/wiki/Falco-Rules]
                         for details)
+                        
+  -ef OUTPUT_FILE, --external_falco OUTPUT_FILE
+                        Dagda doesn't start its own sysdig/falco and it will 
+                        read the external sysdig/falco output file passed by
+                        parameter. The external sysdig/falco must be started
+                        with the next parameters (See Falco wiki for details
+                        [https://github.com/draios/falco/wiki]):
+                            -pc 
+                            -o json_output=true 
+                            -o file_output.enabled=true
 ```
 
 If you want know the **Dagda** REST API, see the [REST API](https://github.com/eliasgranderubio/dagda/wiki/REST-API) wiki page.
