@@ -360,6 +360,7 @@ docker container.</td>
                   {
                      "product": "lxml",
                      "version": "1.0.1",
+                     "product_file_path": "/opt/jboss/python/lxml.1.0.1.py",
                      "is_vulnerable": true,
                      "is_false_positive": false,
                      "vulnerabilities": [
