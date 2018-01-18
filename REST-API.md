@@ -585,6 +585,7 @@ name, included all static analysis and all runtime monitoring.</td>
                    {
                       "product": "xalan-java",
                       "version": "2.5.2",
+                      "product_file_path": "/opt/jboss/java/xalan.2.5.2.jar",
                       "is_vulnerable": true,
                       "is_false_positive": false,
                       "vulnerabilities": [
@@ -637,6 +638,7 @@ name, included all static analysis and all runtime monitoring.</td>
                       {
                          "product": "lxml",
                          "version": "1.0.1",
+                         "product_file_path": "/opt/jboss/python/lxml.1.0.1.py",
                          "is_vulnerable": true,
                          "is_false_positive": false,
                          "vulnerabilities": [
