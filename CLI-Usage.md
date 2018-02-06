@@ -96,16 +96,23 @@ The analysis can take several minutes for finishing, so be patient. If you want 
 
 **Dagda** has a simple docker sub-command for listing all docker images/containers. Below, the `dagda.py docker` usage message is shown:
 ```bash
-usage: dagda.py docker [-h] <command>
+usage: dagda.py docker [-h] <command> [--event_action ACTION] 
+                  [--event_from FROM] [--event_type TYPE] 
 
 Your personal docker API.
 
 Dagda Commands:
   containers            list all running docker containers
+  events                list all docker daemon events
   images                list all docker images
 
 Optional Arguments:
   -h, --help            show this help message and exit
+  
+  --event_from FROM     Filter for docker daemon events
+  --event_type TYPE     Filter for docker daemon events
+  --event_action ACTION 
+                        Filter for docker daemon events
 ```
 
 If you want review the expected output for each command, see the [*docker service*](https://github.com/eliasgranderubio/dagda/wiki/REST-API#docker-service) REST API.
