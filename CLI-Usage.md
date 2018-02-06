@@ -1,4 +1,4 @@
-**Dagda** has a single CLI that allows to perform several sub-commands. Each sub-command has a single target, such as perform the static analysis of known vulnerabilities, trojans, viruses, malware & other malicious threats in docker images/containers, perform monitoring over running containers for detecting anomalous activities, retrieve the analysis history of a concrete docker image/container or perform queries over the CVEs, BIDs, RHBAs, RHSAs & Exploits database which **Dagda** needs for working. Below, the `dagda.py` usage message is shown:
+**Dagda** has a single CLI that allows to perform several sub-commands. Each sub-command has a single target, such as perform the static analysis of known vulnerabilities, trojans, viruses, malware & other malicious threats in docker images/containers, perform monitoring over docker daemon and running containers for detecting anomalous activities, retrieve the analysis history of a concrete docker image/container or perform queries over the CVEs, BIDs, RHBAs, RHSAs & Exploits database which **Dagda** needs for working. Below, the `dagda.py` usage message is shown:
 ```bash
 usage: dagda.py [--version] [--help] <command> [args]
 
@@ -9,7 +9,8 @@ Dagda Commands:
   check                 perform the analysis of known vulnerabilities, trojans, 
                         viruses, malware & other malicious threats in docker 
                         images/containers
-  docker                list all docker images/containers
+  docker                list all docker images/containers and all docker daemon
+                        events
   history               retrieve the analysis history for the docker images
   monitor               perform the monitoring of anomalous activities in
                         running docker containers
@@ -94,7 +95,7 @@ The analysis can take several minutes for finishing, so be patient. If you want 
 
 ### *docker* sub-command
 
-**Dagda** has a simple docker sub-command for listing all docker images/containers. Below, the `dagda.py docker` usage message is shown:
+**Dagda** has a simple docker sub-command for listing all docker images/containers and getting all docker daemon events. Below, the `dagda.py docker` usage message is shown:
 ```bash
 usage: dagda.py docker [-h] <command> [--event_action ACTION] 
                   [--event_from FROM] [--event_type TYPE] 
