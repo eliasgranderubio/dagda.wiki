@@ -219,7 +219,10 @@ docker container.</td>
   </tr>
   <tr>
     <td align="right">PARAMETERS</td>
-    <td>None</td>
+    <td><b>event_action:</b> optional filter for getting docker daemon events<br/>
+        <b>event_from:</b> optional filter for getting docker daemon events<br/>
+        <b>event_type:</b> optional filter for getting docker daemon events
+    </td>
   </tr>
   <tr>
     <td align="right" valign="top">RETURNS</td>
