@@ -9,6 +9,7 @@ At the moment, the REST API has the next services shown below:
 * **[*docker* service](#docker-service)**
    * [docker/images](#dockerimages)
    * [docker/containers](#dockercontainers)
+   * [docker/events](#dockerevents)
 * **[*history* service](#history-service)**
    * [history](#history)
    * [history/&lt;path:image_name>](#historypathimage_name)
@@ -197,6 +198,71 @@ docker container.</td>
 	"image": "sysdig/falco",
 	"name": "adoring_shaw",
 	"status": "running"
+}]</pre>
+    </td>
+  </tr>
+</table>
+
+#### docker/events
+<table style="width:100%"> 
+  <tr>
+    <td align="right">DESCRIPTION</td>
+    <td>Gets all docker daemon events.</td>
+  </tr>
+  <tr>
+    <td align="right">METHOD</td>
+    <td>GET</td>
+  </tr>
+  <tr>
+    <td align="right">URL</td>
+    <td>docker/events</td>
+  </tr>
+  <tr>
+    <td align="right">PARAMETERS</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td align="right" valign="top">RETURNS</td>
+    <td>HTTP/1.1 200 OK<pre>
+[{
+	"Action": "attach",
+        "Actor": {
+            "Attributes": {
+                "build-date": "20171128",
+                "image": "jboss/wildfly",
+                "license": "GPLv2",
+                "name": "amazing_wilson",
+                "vendor": "CentOS"
+            },
+            "ID": "73c5ed015df661ce799baa685a39c32125a47b71f3476e9d452adc381fb8114c"
+        },
+        "Type": "container",
+        "from": "jboss/wildfly",
+        "id": "73c5ed015df661ce799baa685a39c32125a47b71f3476e9d452adc381fb8114c",
+        "scope": "local",
+        "status": "attach",
+        "time": 1517323482,
+        "timeNano": 1517323482957358115
+    },
+    {
+        "Action": "create",
+        "Actor": {
+            "Attributes": {
+                "build-date": "20171128",
+                "image": "jboss/wildfly",
+                "license": "GPLv2",
+                "name": "amazing_wilson",
+                "vendor": "CentOS"
+            },
+            "ID": "73c5ed015df661ce799baa685a39c32125a47b71f3476e9d452adc381fb8114c"
+        },
+        "Type": "container",
+        "from": "jboss/wildfly",
+        "id": "73c5ed015df661ce799baa685a39c32125a47b71f3476e9d452adc381fb8114c",
+        "scope": "local",
+        "status": "create",
+        "time": 1517323482,
+        "timeNano": 1517323482944595092
 }]</pre>
     </td>
   </tr>
