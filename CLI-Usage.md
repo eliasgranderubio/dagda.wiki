@@ -548,7 +548,7 @@ If you want review all your reports, see the [*history*](#history-sub-command) c
 
 **Dagda** can run in a standalone server mode and allows its use by REST API. Below, the `dagda.py start` usage message is shown:
 ```bash
-usage: dagda.py start [-h] [--server_host SERVER_HOST] [--server_port SERVER_PORT]
+usage: dagda.py start [-h] [-d] [--server_host SERVER_HOST] [--server_port SERVER_PORT]
                   [--mongodb_host MONGODB_HOST] [--mongodb_port MONGODB_PORT]
                   [--mongodb_ssl] 
                   [--mongodb_user MONGODB_USER] [--mongodb_pass MONGODB_PASS]
@@ -558,6 +558,7 @@ The Dagda server.
 
 Optional Arguments:
   -h, --help            show this help message and exit
+  -d, --debug           enable debug logging
 
   -s SERVER_HOST, --server_host SERVER_HOST
                         address/interface where the server binds itself. By
