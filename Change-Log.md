@@ -1,7 +1,7 @@
 ## 0.8.0 (Work in progress)
 
 The following features are already implemented and included in the 0.8.0 release.
-* TBD
+* Bug fixing
 
 ## 0.7.0 (Released)
 
