@@ -1,7 +1,7 @@
 Before **Dagda** usage, you must have installed the next requirements:
 
-* Python 3.3.X or later
-* MongoDB 2.4 or later
+* Python 3.4.X or later
+* MongoDB 2.6 or later
 * Docker
 * Pip3
   * PyMongo
