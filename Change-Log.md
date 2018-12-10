@@ -1,8 +1,9 @@
 ## 0.8.0 (Work in progress)
 
 The following features are already implemented and included in the 0.8.0 release.
-* Improved performance of the core processes:
+* Improved the performance of the core processes:
     * Static analysis of the docker images
+    * Database population process
 * Bug fixing
 
 ## 0.7.0 (Released)
