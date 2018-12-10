@@ -1,6 +1,7 @@
 ## 0.8.0 (Work in progress)
 
 The following features are already implemented and included in the 0.8.0 release.
+* Used a production WSGI server instead of Flask
 * Improved the performance of the core processes:
     * Static analysis of the docker images
     * Database population process
