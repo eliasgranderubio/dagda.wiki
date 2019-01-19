@@ -5,6 +5,7 @@ The following features are already implemented and included in the 0.8.0 release
 * Improved the performance of the core processes:
     * Static analysis of the docker images
     * Database population process
+* Replaced ClamAV docker image [geekduck/clamav](https://hub.docker.com/r/geekduck/clamav/) by [tiredofit/clamav](https://hub.docker.com/r/tiredofit/clamav/)
 * Bug fixing
 
 ## 0.7.0 (Released)
