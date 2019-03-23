@@ -3,6 +3,7 @@
 * [Usage][usage]
    * [CLI][cliusage]
    * [REST API][restapi]
+* [Internal workflows][internal_workflows]
 * [Troubleshooting][troubleshooting]
 * [Change Log][changelog]
    * [0.8.0][080]
@@ -14,6 +15,7 @@
 [usage]: https://github.com/eliasgranderubio/dagda/wiki/Usage
 [cliusage]: https://github.com/eliasgranderubio/dagda/wiki/CLI-Usage
 [restapi]: https://github.com/eliasgranderubio/dagda/wiki/REST-API
+[internal_workflows]: https://github.com/eliasgranderubio/dagda/wiki/Internal-workflows
 [troubleshooting]: https://github.com/eliasgranderubio/dagda/wiki/Troubleshooting 
 [changelog]: https://github.com/eliasgranderubio/dagda/wiki/Change-Log
 [080]: https://github.com/eliasgranderubio/dagda/wiki/Change-Log#080-work-in-progress
