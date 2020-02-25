@@ -16,7 +16,7 @@ For fixing this issue, you must set your `dockerd` log driver like `--log-driver
 
 ## Install the kernel headers in the host OS 
 
-**Dagda** is integrated with [Sysdig Falco](http://www.sysdig.org/falco/) for monitoring runtime docker containers to detect anomalous activities, so if you have not installed the kernel headers in the host OS, the error you get in logs might be like this:
+**Dagda** is integrated with [Falco](https://falco.org/) for monitoring runtime docker containers to detect anomalous activities, so if you have not installed the kernel headers in the host OS, the error you get in logs might be like this:
 ```
 <2017-01-13 17:06:21,072> <ERROR> <DagdaServer> <dagda_server> <...>
 <2017-01-13 17:06:21,073> <WARNING> <DagdaServer> <dagda_server> <Runtime behaviour monitor disabled.>
@@ -33,4 +33,4 @@ After that, run the command `/usr/lib/dkms/dkms_autoinstaller start` is recommen
 rmmod: ERROR: Module sysdig_probe is not currently loaded
 ```
 
-**Important to note:** In some distributions it has been detected that the previous error persits even though the previous steps have been done. In this case, you must install [Sysdig](http://www.sysdig.org/) manually for fixing it, so if you need instructions for Sysdig installation, see the [How-to install Sysdig for Linux](https://github.com/draios/sysdig/wiki/How-to-Install-Sysdig-for-Linux) page.
+**Important to note:** In some distributions it has been detected that the previous error persits even though the previous steps have been done. In this case, you must install [Sysdig](http://sysdig.com/) manually for fixing it, so if you need instructions for Sysdig installation, see the [How-to install Sysdig for Linux](https://github.com/draios/sysdig/wiki/How-to-Install-Sysdig-for-Linux) page.
