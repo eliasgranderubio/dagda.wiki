@@ -40,14 +40,14 @@ You can also run MongoDB using docker:
 
 ### Installation of kernel headers in the host OS
 
-You must have installed the kernel headers in the host OS because **Dagda** is integrated with [Sysdig Falco](http://www.sysdig.org/falco/) for monitoring runtime docker containers to detect anomalous activities.
+You must have installed the kernel headers in the host OS because **Dagda** is integrated with [Falco](https://falco.org/) for monitoring runtime docker containers to detect anomalous activities.
 
 This can usually be done on Debian-like distributions with: `apt-get -y install linux-headers-$(uname -r)`
 
 Or, on RHEL-like distributions: `yum -y install kernel-devel-$(uname -r)`
 
-After that, run the command `/usr/lib/dkms/dkms_autoinstaller start` is recommended for avoiding the next Sysdig Falco error trace:
+After that, run the command `/usr/lib/dkms/dkms_autoinstaller start` is recommended for avoiding the next Falco error trace:
 ```
 rmmod: ERROR: Module sysdig_probe is not currently loaded
 ```
-**Important to note:** In some distributions it has been detected that [Sysdig](http://www.sysdig.org/) installation is required, so if you need instructions for Sysdig installation, see the [How-to install Sysdig for Linux](https://github.com/draios/sysdig/wiki/How-to-Install-Sysdig-for-Linux) page.
+**Important to note:** In some distributions it has been detected that [Sysdig](https://sysdig.com/) installation is required, so if you need instructions for Sysdig installation, see the [How-to install Sysdig for Linux](https://github.com/draios/sysdig/wiki/How-to-Install-Sysdig-for-Linux) page.
