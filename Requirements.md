@@ -1,7 +1,7 @@
 Before **Dagda** usage, you must have installed the next requirements:
 
-* Python 3.4.X or later
-* MongoDB 2.6 or later
+* Python 3.8.X or later
+* MongoDB 3.6 or later
 * Docker
 * Pip3
   * PyMongo
@@ -28,7 +28,7 @@ In order to avoid having to use `sudo` when you use the `docker` command, create
 
 ### Installation of MongoDB
 
-You must have installed MongoDB 2.4 or later for using **Dagda** because in MongoDB are stored both the vulnerabilities/exploits and the analysis results.
+You must have installed MongoDB 3.6 or later for using **Dagda** because in MongoDB are stored both the vulnerabilities/exploits and the analysis results.
 
 If you need instructions for MongoDB installation, see the [How-to install MongoDB Community Edition](https://docs.mongodb.com/manual/administration/install-community/) page.
 
