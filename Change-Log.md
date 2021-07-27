@@ -1,4 +1,9 @@
-## 0.8.0 (Work in progress)
+## 0.9.0 (Work in progress)
+
+The following features are already implemented and included in the 0.9.0 release.
+* ...
+
+## 0.8.0 (Released)
 
 The following features are already implemented and included in the 0.8.0 release.
 * Used a production WSGI server instead of Flask
