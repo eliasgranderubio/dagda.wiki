@@ -6,9 +6,9 @@
 * [Internal workflows][internal_workflows]
 * [Troubleshooting][troubleshooting]
 * [Change Log][changelog]
+   * [0.9.0][090]
    * [0.8.0][080]
    * [0.7.0][070]
-   * [0.6.0][060]
 
 [home]: https://github.com/eliasgranderubio/dagda/wiki
 [requirements]: https://github.com/eliasgranderubio/dagda/wiki/Requirements
@@ -18,6 +18,6 @@
 [internal_workflows]: https://github.com/eliasgranderubio/dagda/wiki/Internal-workflows
 [troubleshooting]: https://github.com/eliasgranderubio/dagda/wiki/Troubleshooting 
 [changelog]: https://github.com/eliasgranderubio/dagda/wiki/Change-Log
-[080]: https://github.com/eliasgranderubio/dagda/wiki/Change-Log#080-work-in-progress
+[090]: https://github.com/eliasgranderubio/dagda/wiki/Change-Log#090-work-in-progress
+[080]: https://github.com/eliasgranderubio/dagda/wiki/Change-Log#080-released
 [070]: https://github.com/eliasgranderubio/dagda/wiki/Change-Log#070-released
-[060]: https://github.com/eliasgranderubio/dagda/wiki/Change-Log#060-released
